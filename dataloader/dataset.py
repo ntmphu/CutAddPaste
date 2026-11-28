@@ -47,6 +47,19 @@ class Load_Dataset(Dataset):
     def __len__(self):
         return self.len
 
+def make_negative(train_x, configs):
+    methods = {
+        'cap': (cut_add_paste_outlier, True),
+        'cut': (cut_outliers, False),
+        'trend': (collective_trend_outliers, True),
+        'cut_paste_same': (cut_paste_outliers_same, False),
+        'cut_paste_other': (cut_paste_outliers_other, False),
+        'same_trend': (cut_paste_outliers_same_trend, True),
+    }
+    func, needs_config = methods[configs.variant]
+    x = train_x.copy()  # mỗi lần tạo variant bắt đầu từ dữ liệu gốc
+    return func(x, configs) if needs_config else func(x)
+
 
 # Gives label values (test_y_window) by time window.
 def data_generator(train_data, test_data, train_labels, test_labels, seed, configs):
@@ -77,7 +90,7 @@ def data_generator(train_data, test_data, train_labels, test_labels, seed, confi
     if configs.dataset == 'UCR' or configs.dataset == 'IOpsCompetition':
         _, val_x, _, val_y = train_test_split(train_x, train_y, test_size=0.2, shuffle=True,
                                                         random_state=seed,
-                                                        stratify=test_y_window)
+                                                        stratify=train_y_window)
     else:
         test_x, val_x, test_y, val_y = train_test_split(test_x, test_y_window, test_size=0.2, shuffle=True, random_state=seed,
                                           stratify=test_y_window)
@@ -85,14 +98,14 @@ def data_generator(train_data, test_data, train_labels, test_labels, seed, confi
     train_origin = train_x.copy()
 
     if ((configs.rate != 0) and (configs.rate <= 1)):
-        train_aug_x = cut_add_paste_outlier(train_origin, configs)
+        train_aug_x = make_negative(train_origin, configs)
         sample_num = int(configs.rate * len(train_origin))
         sample_list = [i for i in range(sample_num)]
         sample_list = random.sample(sample_list, sample_num)
         sample = train_aug_x[sample_list, :, :]
     elif configs.rate > 1:
-        train_aug_x_1 = cut_add_paste_outlier(train_origin, configs)
-        train_aug_x_2 = cut_add_paste_outlier(train_origin, configs)
+        train_aug_x_1 = make_negative(train_origin, configs)
+        train_aug_x_2 = make_negative(train_origin, configs)
         train_aug_x = np.concatenate((train_aug_x_1, train_aug_x_2), axis=0)
         sample_num = int(configs.rate * len(train_origin))
         sample_list = [i for i in range(sample_num)]

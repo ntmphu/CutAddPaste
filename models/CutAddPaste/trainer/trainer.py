@@ -13,7 +13,7 @@ sys.path.append("../../")
 def Trainer(model, model_optimizer, train_dl, val_dl, test_dl, device, config, idx):
     # Start training
     print("Training started ....")
-    save_path = "./best_network/" + config.dataset
+    save_path = f"./best_network/{config.variant}/" + config.dataset
     os.makedirs(save_path, exist_ok=True)
     early_stopping = EarlyStopping(save_path, idx, patience=300)
 

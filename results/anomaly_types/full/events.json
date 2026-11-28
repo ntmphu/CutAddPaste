@@ -1,0 +1,2942 @@
+[
+  {
+    "start": 1388,
+    "end": 1389,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.683705246611078,
+    "series_id": "global_point_00",
+    "event_id": "global_point_00_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      2,
+      0
+    ],
+    "event_spawn_key": [
+      2,
+      1
+    ],
+    "amplitude": 0.9773898633947985,
+    "period": 16.795596013970243,
+    "phase": 5.749311123841686
+  },
+  {
+    "start": 1345,
+    "end": 1346,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.518212108957601,
+    "series_id": "global_point_01",
+    "event_id": "global_point_01_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      3,
+      0
+    ],
+    "event_spawn_key": [
+      3,
+      1
+    ],
+    "amplitude": 0.9119610236472697,
+    "period": 17.81053566164405,
+    "phase": 5.011946144773074
+  },
+  {
+    "start": 2006,
+    "end": 2007,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.79261114335694,
+    "series_id": "global_point_02",
+    "event_id": "global_point_02_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      4,
+      0
+    ],
+    "event_spawn_key": [
+      4,
+      1
+    ],
+    "amplitude": 1.0728283683881346,
+    "period": 19.103788379555862,
+    "phase": 3.5174848565405594
+  },
+  {
+    "start": 2503,
+    "end": 2504,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.615911632246292,
+    "series_id": "global_point_03",
+    "event_id": "global_point_03_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      5,
+      0
+    ],
+    "event_spawn_key": [
+      5,
+      1
+    ],
+    "amplitude": 0.9381624639344925,
+    "period": 17.77910896001344,
+    "phase": 6.054796547375791
+  },
+  {
+    "start": 1555,
+    "end": 1556,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.576882196589819,
+    "series_id": "global_point_04",
+    "event_id": "global_point_04_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      6,
+      0
+    ],
+    "event_spawn_key": [
+      6,
+      1
+    ],
+    "amplitude": 0.9296908138814172,
+    "period": 20.82492781140617,
+    "phase": 4.118755383121936
+  },
+  {
+    "start": 3018,
+    "end": 3019,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.5933168978558268,
+    "series_id": "global_point_05",
+    "event_id": "global_point_05_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      7,
+      0
+    ],
+    "event_spawn_key": [
+      7,
+      1
+    ],
+    "amplitude": 0.9400937943138923,
+    "period": 17.82603299564693,
+    "phase": 2.207421769812681
+  },
+  {
+    "start": 1638,
+    "end": 1639,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.789828703714654,
+    "series_id": "global_point_06",
+    "event_id": "global_point_06_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      8,
+      0
+    ],
+    "event_spawn_key": [
+      8,
+      1
+    ],
+    "amplitude": 1.0677667247356764,
+    "period": 21.92665064233001,
+    "phase": 3.573585864163109
+  },
+  {
+    "start": 2483,
+    "end": 2484,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.6808730817627846,
+    "series_id": "global_point_07",
+    "event_id": "global_point_07_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      9,
+      0
+    ],
+    "event_spawn_key": [
+      9,
+      1
+    ],
+    "amplitude": 1.0130784583362884,
+    "period": 16.657335577243952,
+    "phase": 6.16010234396509
+  },
+  {
+    "start": 1876,
+    "end": 1877,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.8058737348320275,
+    "series_id": "global_point_08",
+    "event_id": "global_point_08_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      10,
+      0
+    ],
+    "event_spawn_key": [
+      10,
+      1
+    ],
+    "amplitude": 1.0850551848593264,
+    "period": 19.410601673291914,
+    "phase": 2.3753050626697916
+  },
+  {
+    "start": 1033,
+    "end": 1034,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.8013521826692065,
+    "series_id": "global_point_09",
+    "event_id": "global_point_09_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      11,
+      0
+    ],
+    "event_spawn_key": [
+      11,
+      1
+    ],
+    "amplitude": 1.08002256522998,
+    "period": 19.511343604849834,
+    "phase": 0.5927215925284114
+  },
+  {
+    "start": 2340,
+    "end": 2341,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.6927733076147795,
+    "series_id": "global_point_10",
+    "event_id": "global_point_10_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      12,
+      0
+    ],
+    "event_spawn_key": [
+      12,
+      1
+    ],
+    "amplitude": 1.004276447442635,
+    "period": 17.951649196831916,
+    "phase": 5.183075663163459
+  },
+  {
+    "start": 2949,
+    "end": 2950,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.7522715509043159,
+    "series_id": "global_point_11",
+    "event_id": "global_point_11_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      13,
+      0
+    ],
+    "event_spawn_key": [
+      13,
+      1
+    ],
+    "amplitude": 1.0402095725212133,
+    "period": 18.56283746944222,
+    "phase": 0.6428847209844348
+  },
+  {
+    "start": 2271,
+    "end": 2272,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.5870865270891406,
+    "series_id": "global_point_12",
+    "event_id": "global_point_12_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      14,
+      0
+    ],
+    "event_spawn_key": [
+      14,
+      1
+    ],
+    "amplitude": 0.9303141252483871,
+    "period": 19.671101719431036,
+    "phase": 1.3591525005301566
+  },
+  {
+    "start": 2449,
+    "end": 2450,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.7267480339928754,
+    "series_id": "global_point_13",
+    "event_id": "global_point_13_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      15,
+      0
+    ],
+    "event_spawn_key": [
+      15,
+      1
+    ],
+    "amplitude": 1.0274927289141824,
+    "period": 18.801539526339518,
+    "phase": 0.7753026862032703
+  },
+  {
+    "start": 2234,
+    "end": 2235,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.779148966701543,
+    "series_id": "global_point_14",
+    "event_id": "global_point_14_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      16,
+      0
+    ],
+    "event_spawn_key": [
+      16,
+      1
+    ],
+    "amplitude": 1.0583083247442593,
+    "period": 18.947180975981063,
+    "phase": 3.9856714030735945
+  },
+  {
+    "start": 2224,
+    "end": 2225,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.7965925471846158,
+    "series_id": "global_point_15",
+    "event_id": "global_point_15_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      17,
+      0
+    ],
+    "event_spawn_key": [
+      17,
+      1
+    ],
+    "amplitude": 1.0578674243310362,
+    "period": 21.370622752214768,
+    "phase": 5.498843192673434
+  },
+  {
+    "start": 1343,
+    "end": 1344,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -1.8059009297199924,
+    "series_id": "global_point_16",
+    "event_id": "global_point_16_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      18,
+      0
+    ],
+    "event_spawn_key": [
+      18,
+      1
+    ],
+    "amplitude": 1.0744681247602905,
+    "period": 20.87668865644827,
+    "phase": 4.345422834984285
+  },
+  {
+    "start": 2619,
+    "end": 2620,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.645426750470686,
+    "series_id": "global_point_17",
+    "event_id": "global_point_17_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      19,
+      0
+    ],
+    "event_spawn_key": [
+      19,
+      1
+    ],
+    "amplitude": 0.9661628751257539,
+    "period": 16.356470103049137,
+    "phase": 2.2519790136937288
+  },
+  {
+    "start": 1118,
+    "end": 1119,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.835969003938875,
+    "series_id": "global_point_18",
+    "event_id": "global_point_18_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      20,
+      0
+    ],
+    "event_spawn_key": [
+      20,
+      1
+    ],
+    "amplitude": 1.0898273117318298,
+    "period": 20.541588373197143,
+    "phase": 5.527152365644999
+  },
+  {
+    "start": 2122,
+    "end": 2123,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 1.6546262954665,
+    "series_id": "global_point_19",
+    "event_id": "global_point_19_0",
+    "anomaly_type": "global_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      21,
+      0
+    ],
+    "event_spawn_key": [
+      21,
+      1
+    ],
+    "amplitude": 0.9920089333580636,
+    "period": 18.588486799361867,
+    "phase": 3.2756249265963855
+  },
+  {
+    "start": 2386,
+    "end": 2387,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": -0.7646021446005928,
+    "series_id": "contextual_point_00",
+    "event_id": "contextual_point_00_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      22,
+      0
+    ],
+    "event_spawn_key": [
+      22,
+      1
+    ],
+    "amplitude": 0.955752680750741,
+    "period": 21.584284795970973,
+    "phase": 3.974706637804544
+  },
+  {
+    "start": 1217,
+    "end": 1218,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.8133734302121503,
+    "series_id": "contextual_point_01",
+    "event_id": "contextual_point_01_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      23,
+      0
+    ],
+    "event_spawn_key": [
+      23,
+      1
+    ],
+    "amplitude": 1.0167167877651877,
+    "period": 18.13063252930469,
+    "phase": 2.040766498904773
+  },
+  {
+    "start": 2335,
+    "end": 2336,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.8604224369129941,
+    "series_id": "contextual_point_02",
+    "event_id": "contextual_point_02_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      24,
+      0
+    ],
+    "event_spawn_key": [
+      24,
+      1
+    ],
+    "amplitude": 1.0755280461412426,
+    "period": 18.641278803621766,
+    "phase": 5.405468970645156
+  },
+  {
+    "start": 2143,
+    "end": 2144,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": 0.7744217192102936,
+    "series_id": "contextual_point_03",
+    "event_id": "contextual_point_03_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      25,
+      0
+    ],
+    "event_spawn_key": [
+      25,
+      1
+    ],
+    "amplitude": 0.9680271490128669,
+    "period": 21.775745972503792,
+    "phase": 1.5909317689515983
+  },
+  {
+    "start": 2311,
+    "end": 2312,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": -0.8261523182246835,
+    "series_id": "contextual_point_04",
+    "event_id": "contextual_point_04_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      26,
+      0
+    ],
+    "event_spawn_key": [
+      26,
+      1
+    ],
+    "amplitude": 1.0326903977808544,
+    "period": 16.901487194777495,
+    "phase": 4.127902574653894
+  },
+  {
+    "start": 2101,
+    "end": 2102,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": 0.8173096706542093,
+    "series_id": "contextual_point_05",
+    "event_id": "contextual_point_05_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      27,
+      0
+    ],
+    "event_spawn_key": [
+      27,
+      1
+    ],
+    "amplitude": 1.0216370883177617,
+    "period": 16.063421902246166,
+    "phase": 5.490574359619186
+  },
+  {
+    "start": 3010,
+    "end": 3011,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 0.7768929891438423,
+    "series_id": "contextual_point_06",
+    "event_id": "contextual_point_06_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      28,
+      0
+    ],
+    "event_spawn_key": [
+      28,
+      1
+    ],
+    "amplitude": 0.9711162364298028,
+    "period": 17.697806947868404,
+    "phase": 5.568224644269227
+  },
+  {
+    "start": 2612,
+    "end": 2613,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.8231945161141175,
+    "series_id": "contextual_point_07",
+    "event_id": "contextual_point_07_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      29,
+      0
+    ],
+    "event_spawn_key": [
+      29,
+      1
+    ],
+    "amplitude": 1.0289931451426468,
+    "period": 17.027436082583314,
+    "phase": 4.024216475443765
+  },
+  {
+    "start": 1542,
+    "end": 1543,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.7322737086889299,
+    "series_id": "contextual_point_08",
+    "event_id": "contextual_point_08_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      30,
+      0
+    ],
+    "event_spawn_key": [
+      30,
+      1
+    ],
+    "amplitude": 0.9153421358611623,
+    "period": 17.223681193742767,
+    "phase": 5.234780730495732
+  },
+  {
+    "start": 2555,
+    "end": 2556,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 0.8609869147772141,
+    "series_id": "contextual_point_09",
+    "event_id": "contextual_point_09_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      31,
+      0
+    ],
+    "event_spawn_key": [
+      31,
+      1
+    ],
+    "amplitude": 1.0762336434715176,
+    "period": 16.199331093202538,
+    "phase": 1.626230775525315
+  },
+  {
+    "start": 1199,
+    "end": 1200,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 0.8059905242831729,
+    "series_id": "contextual_point_10",
+    "event_id": "contextual_point_10_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      32,
+      0
+    ],
+    "event_spawn_key": [
+      32,
+      1
+    ],
+    "amplitude": 1.007488155353966,
+    "period": 19.757108437759793,
+    "phase": 0.6084120313865145
+  },
+  {
+    "start": 2930,
+    "end": 2931,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": 0.8778830770208871,
+    "series_id": "contextual_point_11",
+    "event_id": "contextual_point_11_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      33,
+      0
+    ],
+    "event_spawn_key": [
+      33,
+      1
+    ],
+    "amplitude": 1.0973538462761088,
+    "period": 20.776599567263563,
+    "phase": 3.645598780063869
+  },
+  {
+    "start": 1415,
+    "end": 1416,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": -0.7956040825845827,
+    "series_id": "contextual_point_12",
+    "event_id": "contextual_point_12_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      34,
+      0
+    ],
+    "event_spawn_key": [
+      34,
+      1
+    ],
+    "amplitude": 0.9945051032307284,
+    "period": 17.21383620840525,
+    "phase": 1.1332906839782486
+  },
+  {
+    "start": 2502,
+    "end": 2503,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": -0.7544268798385257,
+    "series_id": "contextual_point_13",
+    "event_id": "contextual_point_13_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      35,
+      0
+    ],
+    "event_spawn_key": [
+      35,
+      1
+    ],
+    "amplitude": 0.9430335997981572,
+    "period": 18.955242230751765,
+    "phase": 1.000220795782727
+  },
+  {
+    "start": 1864,
+    "end": 1865,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": 0.8771478741985845,
+    "series_id": "contextual_point_14",
+    "event_id": "contextual_point_14_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      36,
+      0
+    ],
+    "event_spawn_key": [
+      36,
+      1
+    ],
+    "amplitude": 1.0964348427482307,
+    "period": 16.805967210544203,
+    "phase": 5.170650603584991
+  },
+  {
+    "start": 2410,
+    "end": 2411,
+    "channels": [
+      0
+    ],
+    "sign": 1,
+    "value": -0.8266116854120155,
+    "series_id": "contextual_point_15",
+    "event_id": "contextual_point_15_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      37,
+      0
+    ],
+    "event_spawn_key": [
+      37,
+      1
+    ],
+    "amplitude": 1.0332646067650193,
+    "period": 19.458633110985453,
+    "phase": 1.0668663841471242
+  },
+  {
+    "start": 1320,
+    "end": 1321,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.803738648856053,
+    "series_id": "contextual_point_16",
+    "event_id": "contextual_point_16_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      38,
+      0
+    ],
+    "event_spawn_key": [
+      38,
+      1
+    ],
+    "amplitude": 1.004673311070066,
+    "period": 20.920036394708497,
+    "phase": 1.6571816299107993
+  },
+  {
+    "start": 1173,
+    "end": 1174,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": 0.8495026816763526,
+    "series_id": "contextual_point_17",
+    "event_id": "contextual_point_17_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      39,
+      0
+    ],
+    "event_spawn_key": [
+      39,
+      1
+    ],
+    "amplitude": 1.0618783520954407,
+    "period": 21.304120408432524,
+    "phase": 3.1978377908115303
+  },
+  {
+    "start": 1952,
+    "end": 1953,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.7516925899021325,
+    "series_id": "contextual_point_18",
+    "event_id": "contextual_point_18_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      40,
+      0
+    ],
+    "event_spawn_key": [
+      40,
+      1
+    ],
+    "amplitude": 0.9396157373776656,
+    "period": 16.149593711044393,
+    "phase": 3.7989384207101815
+  },
+  {
+    "start": 1108,
+    "end": 1109,
+    "channels": [
+      0
+    ],
+    "sign": -1,
+    "value": -0.8538903115295071,
+    "series_id": "contextual_point_19",
+    "event_id": "contextual_point_19_0",
+    "anomaly_type": "contextual_point",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      41,
+      0
+    ],
+    "event_spawn_key": [
+      41,
+      1
+    ],
+    "amplitude": 1.0673628894118838,
+    "period": 16.587887114001695,
+    "phase": 2.9218789133884586
+  },
+  {
+    "start": 2393,
+    "end": 2508,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_00",
+    "event_id": "shape_00_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      42,
+      0
+    ],
+    "event_spawn_key": [
+      42,
+      1
+    ],
+    "amplitude": 0.9742212617665827,
+    "period": 19.218756482129322,
+    "phase": 4.8893076631241525
+  },
+  {
+    "start": 1382,
+    "end": 1489,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_01",
+    "event_id": "shape_01_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      43,
+      0
+    ],
+    "event_spawn_key": [
+      43,
+      1
+    ],
+    "amplitude": 1.0362375250417697,
+    "period": 17.818945185217483,
+    "phase": 1.8041742601399045
+  },
+  {
+    "start": 1452,
+    "end": 1575,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_02",
+    "event_id": "shape_02_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      44,
+      0
+    ],
+    "event_spawn_key": [
+      44,
+      1
+    ],
+    "amplitude": 1.0524856712583708,
+    "period": 20.54877679166523,
+    "phase": 3.8689950033236897
+  },
+  {
+    "start": 2568,
+    "end": 2695,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_03",
+    "event_id": "shape_03_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      45,
+      0
+    ],
+    "event_spawn_key": [
+      45,
+      1
+    ],
+    "amplitude": 1.0891932348604716,
+    "period": 21.15051198183216,
+    "phase": 0.8315169142122358
+  },
+  {
+    "start": 1988,
+    "end": 2087,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_04",
+    "event_id": "shape_04_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      46,
+      0
+    ],
+    "event_spawn_key": [
+      46,
+      1
+    ],
+    "amplitude": 0.9563466311725837,
+    "period": 16.562026285367583,
+    "phase": 6.182807356240057
+  },
+  {
+    "start": 1591,
+    "end": 1712,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_05",
+    "event_id": "shape_05_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      47,
+      0
+    ],
+    "event_spawn_key": [
+      47,
+      1
+    ],
+    "amplitude": 0.9563937356509284,
+    "period": 20.164864427301556,
+    "phase": 4.84267184258528
+  },
+  {
+    "start": 1572,
+    "end": 1689,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_06",
+    "event_id": "shape_06_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      48,
+      0
+    ],
+    "event_spawn_key": [
+      48,
+      1
+    ],
+    "amplitude": 0.9652288622875231,
+    "period": 19.482304035736412,
+    "phase": 0.49518561668869115
+  },
+  {
+    "start": 1722,
+    "end": 1850,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_07",
+    "event_id": "shape_07_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      49,
+      0
+    ],
+    "event_spawn_key": [
+      49,
+      1
+    ],
+    "amplitude": 1.007394637240395,
+    "period": 21.383189847159507,
+    "phase": 0.5846444474863998
+  },
+  {
+    "start": 1795,
+    "end": 1911,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_08",
+    "event_id": "shape_08_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      50,
+      0
+    ],
+    "event_spawn_key": [
+      50,
+      1
+    ],
+    "amplitude": 0.9816095301067045,
+    "period": 19.28542344035661,
+    "phase": 0.13825718120396613
+  },
+  {
+    "start": 2253,
+    "end": 2370,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_09",
+    "event_id": "shape_09_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      51,
+      0
+    ],
+    "event_spawn_key": [
+      51,
+      1
+    ],
+    "amplitude": 1.0102107821134527,
+    "period": 19.50887512984572,
+    "phase": 1.977355332804648
+  },
+  {
+    "start": 2018,
+    "end": 2145,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_10",
+    "event_id": "shape_10_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      52,
+      0
+    ],
+    "event_spawn_key": [
+      52,
+      1
+    ],
+    "amplitude": 0.964037455607563,
+    "period": 21.194430231890212,
+    "phase": 4.001288633335094
+  },
+  {
+    "start": 1765,
+    "end": 1894,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_11",
+    "event_id": "shape_11_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      53,
+      0
+    ],
+    "event_spawn_key": [
+      53,
+      1
+    ],
+    "amplitude": 1.0014520356732748,
+    "period": 21.55880717971638,
+    "phase": 5.97862571548425
+  },
+  {
+    "start": 1296,
+    "end": 1396,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_12",
+    "event_id": "shape_12_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      54,
+      0
+    ],
+    "event_spawn_key": [
+      54,
+      1
+    ],
+    "amplitude": 1.000475142704558,
+    "period": 16.663098707225405,
+    "phase": 1.5636365343700012
+  },
+  {
+    "start": 2758,
+    "end": 2860,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_13",
+    "event_id": "shape_13_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      55,
+      0
+    ],
+    "event_spawn_key": [
+      55,
+      1
+    ],
+    "amplitude": 0.9203512676218736,
+    "period": 16.944047600205707,
+    "phase": 5.5090652916494065
+  },
+  {
+    "start": 2964,
+    "end": 3067,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_14",
+    "event_id": "shape_14_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      56,
+      0
+    ],
+    "event_spawn_key": [
+      56,
+      1
+    ],
+    "amplitude": 0.9411206917883098,
+    "period": 17.148451152345483,
+    "phase": 4.295595189679053
+  },
+  {
+    "start": 2363,
+    "end": 2493,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_15",
+    "event_id": "shape_15_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      57,
+      0
+    ],
+    "event_spawn_key": [
+      57,
+      1
+    ],
+    "amplitude": 1.0225075082524757,
+    "period": 21.711421861385915,
+    "phase": 5.294660340139596
+  },
+  {
+    "start": 1518,
+    "end": 1648,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_16",
+    "event_id": "shape_16_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      58,
+      0
+    ],
+    "event_spawn_key": [
+      58,
+      1
+    ],
+    "amplitude": 0.936905737017051,
+    "period": 21.636162723909933,
+    "phase": 1.924515966553898
+  },
+  {
+    "start": 2488,
+    "end": 2608,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "third_harmonic": 0.4,
+    "series_id": "shape_17",
+    "event_id": "shape_17_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      59,
+      0
+    ],
+    "event_spawn_key": [
+      59,
+      1
+    ],
+    "amplitude": 0.9883687278407639,
+    "period": 20.014375845479663,
+    "phase": 2.82277693424898
+  },
+  {
+    "start": 2850,
+    "end": 2959,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_18",
+    "event_id": "shape_18_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      60,
+      0
+    ],
+    "event_spawn_key": [
+      60,
+      1
+    ],
+    "amplitude": 1.0034362489854314,
+    "period": 18.23848707807117,
+    "phase": 3.2226577927001223
+  },
+  {
+    "start": 1193,
+    "end": 1312,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "third_harmonic": -0.4,
+    "series_id": "shape_19",
+    "event_id": "shape_19_0",
+    "anomaly_type": "shape",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      61,
+      0
+    ],
+    "event_spawn_key": [
+      61,
+      1
+    ],
+    "amplitude": 1.066801364660587,
+    "period": 19.889496171811615,
+    "phase": 2.918962843936862
+  },
+  {
+    "start": 1059,
+    "end": 1160,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_00",
+    "event_id": "seasonal_00_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      62,
+      0
+    ],
+    "event_spawn_key": [
+      62,
+      1
+    ],
+    "amplitude": 1.0564127330346593,
+    "period": 16.90891048301871,
+    "phase": 5.657689671819186
+  },
+  {
+    "start": 2347,
+    "end": 2445,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_01",
+    "event_id": "seasonal_01_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      63,
+      0
+    ],
+    "event_spawn_key": [
+      63,
+      1
+    ],
+    "amplitude": 0.9527592232619722,
+    "period": 16.409007591812372,
+    "phase": 3.4719635180941295
+  },
+  {
+    "start": 1571,
+    "end": 1689,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_02",
+    "event_id": "seasonal_02_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      64,
+      0
+    ],
+    "event_spawn_key": [
+      64,
+      1
+    ],
+    "amplitude": 0.9721695808355589,
+    "period": 19.59094965341142,
+    "phase": 0.001591724533971034
+  },
+  {
+    "start": 1800,
+    "end": 1911,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_03",
+    "event_id": "seasonal_03_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      65,
+      0
+    ],
+    "event_spawn_key": [
+      65,
+      1
+    ],
+    "amplitude": 0.910679510048931,
+    "period": 18.557922775965046,
+    "phase": 0.48106526801876165
+  },
+  {
+    "start": 1136,
+    "end": 1264,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_04",
+    "event_id": "seasonal_04_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      66,
+      0
+    ],
+    "event_spawn_key": [
+      66,
+      1
+    ],
+    "amplitude": 1.0078266457522458,
+    "period": 21.30308715039238,
+    "phase": 0.0013725236007446626
+  },
+  {
+    "start": 2819,
+    "end": 2936,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_05",
+    "event_id": "seasonal_05_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      67,
+      0
+    ],
+    "event_spawn_key": [
+      67,
+      1
+    ],
+    "amplitude": 1.0602045849216315,
+    "period": 19.54033794531889,
+    "phase": 4.355631968117024
+  },
+  {
+    "start": 1966,
+    "end": 2086,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_06",
+    "event_id": "seasonal_06_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      68,
+      0
+    ],
+    "event_spawn_key": [
+      68,
+      1
+    ],
+    "amplitude": 0.9710066833978549,
+    "period": 20.08160227690788,
+    "phase": 1.4659943088306329
+  },
+  {
+    "start": 1807,
+    "end": 1912,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_07",
+    "event_id": "seasonal_07_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      69,
+      0
+    ],
+    "event_spawn_key": [
+      69,
+      1
+    ],
+    "amplitude": 1.0527239798211294,
+    "period": 17.458013132056326,
+    "phase": 1.582929842816944
+  },
+  {
+    "start": 2918,
+    "end": 3019,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_08",
+    "event_id": "seasonal_08_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      70,
+      0
+    ],
+    "event_spawn_key": [
+      70,
+      1
+    ],
+    "amplitude": 1.0700858309784358,
+    "period": 16.855765042229912,
+    "phase": 6.277852995296459
+  },
+  {
+    "start": 1933,
+    "end": 2037,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_09",
+    "event_id": "seasonal_09_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      71,
+      0
+    ],
+    "event_spawn_key": [
+      71,
+      1
+    ],
+    "amplitude": 1.0956711188421684,
+    "period": 17.327390472319415,
+    "phase": 2.5648149850060795
+  },
+  {
+    "start": 2346,
+    "end": 2475,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_10",
+    "event_id": "seasonal_10_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      72,
+      0
+    ],
+    "event_spawn_key": [
+      72,
+      1
+    ],
+    "amplitude": 0.9616986628371756,
+    "period": 21.476821009625944,
+    "phase": 0.6090463682292738
+  },
+  {
+    "start": 1788,
+    "end": 1905,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_11",
+    "event_id": "seasonal_11_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      73,
+      0
+    ],
+    "event_spawn_key": [
+      73,
+      1
+    ],
+    "amplitude": 1.0630771794229537,
+    "period": 19.566880242974626,
+    "phase": 2.70471827309907
+  },
+  {
+    "start": 1193,
+    "end": 1309,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_12",
+    "event_id": "seasonal_12_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      74,
+      0
+    ],
+    "event_spawn_key": [
+      74,
+      1
+    ],
+    "amplitude": 0.9063064201737383,
+    "period": 19.277001375790466,
+    "phase": 4.433626369642832
+  },
+  {
+    "start": 2495,
+    "end": 2599,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_13",
+    "event_id": "seasonal_13_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      75,
+      0
+    ],
+    "event_spawn_key": [
+      75,
+      1
+    ],
+    "amplitude": 0.959747292497778,
+    "period": 17.276855095721032,
+    "phase": 1.6875947852766393
+  },
+  {
+    "start": 1855,
+    "end": 1962,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_14",
+    "event_id": "seasonal_14_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      76,
+      0
+    ],
+    "event_spawn_key": [
+      76,
+      1
+    ],
+    "amplitude": 1.0680768321983152,
+    "period": 17.783941921632668,
+    "phase": 0.8175068828442755
+  },
+  {
+    "start": 1403,
+    "end": 1501,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_15",
+    "event_id": "seasonal_15_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      77,
+      0
+    ],
+    "event_spawn_key": [
+      77,
+      1
+    ],
+    "amplitude": 1.0258156457650716,
+    "period": 16.300345752908758,
+    "phase": 4.021437960736809
+  },
+  {
+    "start": 2426,
+    "end": 2553,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_16",
+    "event_id": "seasonal_16_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      78,
+      0
+    ],
+    "event_spawn_key": [
+      78,
+      1
+    ],
+    "amplitude": 1.0307078419651003,
+    "period": 21.23802599120326,
+    "phase": 0.8476804143912581
+  },
+  {
+    "start": 1327,
+    "end": 1423,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_17",
+    "event_id": "seasonal_17_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      79,
+      0
+    ],
+    "event_spawn_key": [
+      79,
+      1
+    ],
+    "amplitude": 0.9841570169055196,
+    "period": 16.004837459474597,
+    "phase": 0.3295109790987078
+  },
+  {
+    "start": 2815,
+    "end": 2920,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_phase_offset": 2.9845130209103035,
+    "series_id": "seasonal_18",
+    "event_id": "seasonal_18_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      80,
+      0
+    ],
+    "event_spawn_key": [
+      80,
+      1
+    ],
+    "amplitude": 1.0207019812383902,
+    "period": 17.56625056924997,
+    "phase": 5.882370387828145
+  },
+  {
+    "start": 1472,
+    "end": 1584,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_phase_offset": -2.9845130209103035,
+    "series_id": "seasonal_19",
+    "event_id": "seasonal_19_0",
+    "anomaly_type": "seasonal",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      81,
+      0
+    ],
+    "event_spawn_key": [
+      81,
+      1
+    ],
+    "amplitude": 0.9019557940347969,
+    "period": 18.651443588494544,
+    "phase": 2.0135397933521686
+  },
+  {
+    "start": 1927,
+    "end": 2045,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.8694090027199238,
+    "series_id": "trend_00",
+    "event_id": "trend_00_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      82,
+      0
+    ],
+    "event_spawn_key": [
+      82,
+      1
+    ],
+    "amplitude": 0.9660100030221376,
+    "period": 19.66828782985665,
+    "phase": 3.9071780664844336
+  },
+  {
+    "start": 1190,
+    "end": 1297,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.8111403616810462,
+    "series_id": "trend_01",
+    "event_id": "trend_01_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      83,
+      0
+    ],
+    "event_spawn_key": [
+      83,
+      1
+    ],
+    "amplitude": 0.9012670685344958,
+    "period": 17.85137355274308,
+    "phase": 0.893502787025215
+  },
+  {
+    "start": 1852,
+    "end": 1958,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.9384970733813642,
+    "series_id": "trend_02",
+    "event_id": "trend_02_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      84,
+      0
+    ],
+    "event_spawn_key": [
+      84,
+      1
+    ],
+    "amplitude": 1.0427745259792935,
+    "period": 17.585983778884465,
+    "phase": 6.230457700019016
+  },
+  {
+    "start": 2688,
+    "end": 2810,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.9659170567941078,
+    "series_id": "trend_03",
+    "event_id": "trend_03_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      85,
+      0
+    ],
+    "event_spawn_key": [
+      85,
+      1
+    ],
+    "amplitude": 1.0732411742156753,
+    "period": 20.33341533970616,
+    "phase": 0.7693363021665214
+  },
+  {
+    "start": 2184,
+    "end": 2313,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.8506388312202822,
+    "series_id": "trend_04",
+    "event_id": "trend_04_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      86,
+      0
+    ],
+    "event_spawn_key": [
+      86,
+      1
+    ],
+    "amplitude": 0.9451542569114246,
+    "period": 21.439341141498176,
+    "phase": 2.6469872538805808
+  },
+  {
+    "start": 1140,
+    "end": 1271,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.8220104572595763,
+    "series_id": "trend_05",
+    "event_id": "trend_05_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      87,
+      0
+    ],
+    "event_spawn_key": [
+      87,
+      1
+    ],
+    "amplitude": 0.9133449525106404,
+    "period": 21.776068565693333,
+    "phase": 1.7693848727756465
+  },
+  {
+    "start": 1103,
+    "end": 1220,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.860838097817016,
+    "series_id": "trend_06",
+    "event_id": "trend_06_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      88,
+      0
+    ],
+    "event_spawn_key": [
+      88,
+      1
+    ],
+    "amplitude": 0.95648677535224,
+    "period": 19.514245186740677,
+    "phase": 3.7710136543165182
+  },
+  {
+    "start": 2695,
+    "end": 2815,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.852329052931986,
+    "series_id": "trend_07",
+    "event_id": "trend_07_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      89,
+      0
+    ],
+    "event_spawn_key": [
+      89,
+      1
+    ],
+    "amplitude": 0.94703228103554,
+    "period": 20.05763076978725,
+    "phase": 3.6935505751411055
+  },
+  {
+    "start": 2942,
+    "end": 3053,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.883057825429545,
+    "series_id": "trend_08",
+    "event_id": "trend_08_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      90,
+      0
+    ],
+    "event_spawn_key": [
+      90,
+      1
+    ],
+    "amplitude": 0.9811753615883834,
+    "period": 18.563590576591572,
+    "phase": 5.660859691811103
+  },
+  {
+    "start": 2814,
+    "end": 2917,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.9059370274239001,
+    "series_id": "trend_09",
+    "event_id": "trend_09_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      91,
+      0
+    ],
+    "event_spawn_key": [
+      91,
+      1
+    ],
+    "amplitude": 1.0065966971376668,
+    "period": 17.20146407998947,
+    "phase": 2.386966030099936
+  },
+  {
+    "start": 1487,
+    "end": 1585,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.8664434515678748,
+    "series_id": "trend_10",
+    "event_id": "trend_10_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      92,
+      0
+    ],
+    "event_spawn_key": [
+      92,
+      1
+    ],
+    "amplitude": 0.9627149461865275,
+    "period": 16.263981298399006,
+    "phase": 5.211324663024723
+  },
+  {
+    "start": 2830,
+    "end": 2944,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.9517009989145678,
+    "series_id": "trend_11",
+    "event_id": "trend_11_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      93,
+      0
+    ],
+    "event_spawn_key": [
+      93,
+      1
+    ],
+    "amplitude": 1.0574455543495198,
+    "period": 19.040985874229854,
+    "phase": 0.012970413353879768
+  },
+  {
+    "start": 1719,
+    "end": 1844,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.8158352610351238,
+    "series_id": "trend_12",
+    "event_id": "trend_12_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      94,
+      0
+    ],
+    "event_spawn_key": [
+      94,
+      1
+    ],
+    "amplitude": 0.9064836233723598,
+    "period": 20.779370991612097,
+    "phase": 0.1182075099447365
+  },
+  {
+    "start": 1377,
+    "end": 1491,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.8569360312224947,
+    "series_id": "trend_13",
+    "event_id": "trend_13_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      95,
+      0
+    ],
+    "event_spawn_key": [
+      95,
+      1
+    ],
+    "amplitude": 0.9521511458027719,
+    "period": 19.013783504735727,
+    "phase": 6.243539524937496
+  },
+  {
+    "start": 2102,
+    "end": 2221,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.8673013311010425,
+    "series_id": "trend_14",
+    "event_id": "trend_14_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      96,
+      0
+    ],
+    "event_spawn_key": [
+      96,
+      1
+    ],
+    "amplitude": 0.9636681456678249,
+    "period": 19.826457671976172,
+    "phase": 1.9902203049515543
+  },
+  {
+    "start": 1836,
+    "end": 1952,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.9499151784606791,
+    "series_id": "trend_15",
+    "event_id": "trend_15_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      97,
+      0
+    ],
+    "event_spawn_key": [
+      97,
+      1
+    ],
+    "amplitude": 1.0554613094007546,
+    "period": 19.269338068553488,
+    "phase": 4.94930693597588
+  },
+  {
+    "start": 2616,
+    "end": 2723,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.9838085046684304,
+    "series_id": "trend_16",
+    "event_id": "trend_16_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      98,
+      0
+    ],
+    "event_spawn_key": [
+      98,
+      1
+    ],
+    "amplitude": 1.0931205607427004,
+    "period": 17.89138318403493,
+    "phase": 0.2629601494367432
+  },
+  {
+    "start": 2736,
+    "end": 2865,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.8667371191099075,
+    "series_id": "trend_17",
+    "event_id": "trend_17_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      99,
+      0
+    ],
+    "event_spawn_key": [
+      99,
+      1
+    ],
+    "amplitude": 0.9630412434554527,
+    "period": 21.48812204352567,
+    "phase": 1.560602485276786
+  },
+  {
+    "start": 2297,
+    "end": 2426,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": -1,
+    "peak_drift": -0.9677446939435765,
+    "series_id": "trend_18",
+    "event_id": "trend_18_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      100,
+      0
+    ],
+    "event_spawn_key": [
+      100,
+      1
+    ],
+    "amplitude": 1.0752718821595295,
+    "period": 21.538004057490596,
+    "phase": 0.7771667728094666
+  },
+  {
+    "start": 1963,
+    "end": 2076,
+    "channels": [
+      0,
+      1
+    ],
+    "sign": 1,
+    "peak_drift": 0.8997764226087649,
+    "series_id": "trend_19",
+    "event_id": "trend_19_0",
+    "anomaly_type": "trend",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      101,
+      0
+    ],
+    "event_spawn_key": [
+      101,
+      1
+    ],
+    "amplitude": 0.9997515806764055,
+    "period": 18.756562146662382,
+    "phase": 3.127279969897849
+  },
+  {
+    "start": 2404,
+    "end": 2525,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_00",
+    "event_id": "correlation_00_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      102,
+      0
+    ],
+    "event_spawn_key": [
+      102,
+      1
+    ],
+    "amplitude": 1.0183463321766963,
+    "period": 20.221987563001672,
+    "phase": 3.5741920277061845
+  },
+  {
+    "start": 2554,
+    "end": 2665,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_01",
+    "event_id": "correlation_01_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      103,
+      0
+    ],
+    "event_spawn_key": [
+      103,
+      1
+    ],
+    "amplitude": 0.9301485767629429,
+    "period": 18.509184602682282,
+    "phase": 1.1882255900775458
+  },
+  {
+    "start": 1922,
+    "end": 2025,
+    "channels": [
+      1
+    ],
+    "sign": -1,
+    "phase_offset": -1.5707963267948966,
+    "series_id": "correlation_02",
+    "event_id": "correlation_02_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      104,
+      0
+    ],
+    "event_spawn_key": [
+      104,
+      1
+    ],
+    "amplitude": 1.0074350329726682,
+    "period": 17.181764327996365,
+    "phase": 3.8521715587838803
+  },
+  {
+    "start": 2012,
+    "end": 2139,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_03",
+    "event_id": "correlation_03_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      105,
+      0
+    ],
+    "event_spawn_key": [
+      105,
+      1
+    ],
+    "amplitude": 1.0176993888933263,
+    "period": 21.193837099962494,
+    "phase": 3.4461413371137155
+  },
+  {
+    "start": 2137,
+    "end": 2265,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_04",
+    "event_id": "correlation_04_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      106,
+      0
+    ],
+    "event_spawn_key": [
+      106,
+      1
+    ],
+    "amplitude": 0.9570957997872076,
+    "period": 21.381930878589912,
+    "phase": 5.757652106744861
+  },
+  {
+    "start": 2313,
+    "end": 2416,
+    "channels": [
+      1
+    ],
+    "sign": -1,
+    "phase_offset": -1.5707963267948966,
+    "series_id": "correlation_05",
+    "event_id": "correlation_05_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      107,
+      0
+    ],
+    "event_spawn_key": [
+      107,
+      1
+    ],
+    "amplitude": 0.9730791363217209,
+    "period": 17.22589885832455,
+    "phase": 5.510473555197848
+  },
+  {
+    "start": 2782,
+    "end": 2889,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_06",
+    "event_id": "correlation_06_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      108,
+      0
+    ],
+    "event_spawn_key": [
+      108,
+      1
+    ],
+    "amplitude": 1.0059617954959523,
+    "period": 17.7667366158516,
+    "phase": 1.2497379608106793
+  },
+  {
+    "start": 1750,
+    "end": 1880,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_07",
+    "event_id": "correlation_07_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      109,
+      0
+    ],
+    "event_spawn_key": [
+      109,
+      1
+    ],
+    "amplitude": 1.073366248931708,
+    "period": 21.601056675242233,
+    "phase": 0.6221383238701662
+  },
+  {
+    "start": 1281,
+    "end": 1398,
+    "channels": [
+      1
+    ],
+    "sign": -1,
+    "phase_offset": -1.5707963267948966,
+    "series_id": "correlation_08",
+    "event_id": "correlation_08_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      110,
+      0
+    ],
+    "event_spawn_key": [
+      110,
+      1
+    ],
+    "amplitude": 1.0477854755255915,
+    "period": 19.502590206584223,
+    "phase": 4.291690184540153
+  },
+  {
+    "start": 2722,
+    "end": 2852,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_09",
+    "event_id": "correlation_09_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      111,
+      0
+    ],
+    "event_spawn_key": [
+      111,
+      1
+    ],
+    "amplitude": 1.07919776603423,
+    "period": 21.69927604627334,
+    "phase": 1.8800143652242143
+  },
+  {
+    "start": 1224,
+    "end": 1324,
+    "channels": [
+      1
+    ],
+    "sign": -1,
+    "phase_offset": -1.5707963267948966,
+    "series_id": "correlation_10",
+    "event_id": "correlation_10_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      112,
+      0
+    ],
+    "event_spawn_key": [
+      112,
+      1
+    ],
+    "amplitude": 1.040590860678408,
+    "period": 16.697739982435515,
+    "phase": 5.225082959636103
+  },
+  {
+    "start": 1972,
+    "end": 2073,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_11",
+    "event_id": "correlation_11_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      113,
+      0
+    ],
+    "event_spawn_key": [
+      113,
+      1
+    ],
+    "amplitude": 0.9158747161168715,
+    "period": 16.891074348063697,
+    "phase": 3.4855660505875803
+  },
+  {
+    "start": 2422,
+    "end": 2542,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_12",
+    "event_id": "correlation_12_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      114,
+      0
+    ],
+    "event_spawn_key": [
+      114,
+      1
+    ],
+    "amplitude": 1.0355132234255013,
+    "period": 19.96799041576787,
+    "phase": 4.164942370103166
+  },
+  {
+    "start": 2474,
+    "end": 2592,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_13",
+    "event_id": "correlation_13_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      115,
+      0
+    ],
+    "event_spawn_key": [
+      115,
+      1
+    ],
+    "amplitude": 1.045018309557372,
+    "period": 19.690118961856225,
+    "phase": 5.613535476989485
+  },
+  {
+    "start": 2377,
+    "end": 2475,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_14",
+    "event_id": "correlation_14_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      116,
+      0
+    ],
+    "event_spawn_key": [
+      116,
+      1
+    ],
+    "amplitude": 1.0872564543749497,
+    "period": 16.330483455066656,
+    "phase": 5.313809712897376
+  },
+  {
+    "start": 2121,
+    "end": 2237,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_15",
+    "event_id": "correlation_15_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      117,
+      0
+    ],
+    "event_spawn_key": [
+      117,
+      1
+    ],
+    "amplitude": 0.9698978301324386,
+    "period": 19.40572635758716,
+    "phase": 0.8825766641317357
+  },
+  {
+    "start": 1059,
+    "end": 1186,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_16",
+    "event_id": "correlation_16_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      118,
+      0
+    ],
+    "event_spawn_key": [
+      118,
+      1
+    ],
+    "amplitude": 0.9999799580199307,
+    "period": 21.099318917162698,
+    "phase": 4.497150857086039
+  },
+  {
+    "start": 1343,
+    "end": 1457,
+    "channels": [
+      1
+    ],
+    "sign": -1,
+    "phase_offset": -1.5707963267948966,
+    "series_id": "correlation_17",
+    "event_id": "correlation_17_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      119,
+      0
+    ],
+    "event_spawn_key": [
+      119,
+      1
+    ],
+    "amplitude": 0.97919016748269,
+    "period": 18.919553748755884,
+    "phase": 1.854137787630235
+  },
+  {
+    "start": 1795,
+    "end": 1899,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_18",
+    "event_id": "correlation_18_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      120,
+      0
+    ],
+    "event_spawn_key": [
+      120,
+      1
+    ],
+    "amplitude": 1.0288213189797213,
+    "period": 17.291480124931752,
+    "phase": 5.092665785519141
+  },
+  {
+    "start": 1102,
+    "end": 1216,
+    "channels": [
+      1
+    ],
+    "sign": 1,
+    "phase_offset": 1.5707963267948966,
+    "series_id": "correlation_19",
+    "event_id": "correlation_19_0",
+    "anomaly_type": "correlation",
+    "data_seed": 2026,
+    "raw_spawn_key": [
+      121,
+      0
+    ],
+    "event_spawn_key": [
+      121,
+      1
+    ],
+    "amplitude": 1.0016339258345135,
+    "period": 18.95761549546717,
+    "phase": 5.486369667325913
+  }
+]

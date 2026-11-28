@@ -1,0 +1,2 @@
+variant,seed,anomaly_type,status,validation_fpr,best_epoch,validation_loss,rpa_f1,pr_auc,event_recall,normal_fpr,threshold,positive_prevalence,n_events,interior_coverage
+samecap,1,correlation,ok,0.00998769987699877,77,0.13805560767650604,0.048721071863580996,0.9220736587679599,1.0,0.009884699598790042,0.004653541836887598,0.028154981549815498,20,1.0

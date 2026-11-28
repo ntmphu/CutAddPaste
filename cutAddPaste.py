@@ -37,26 +37,36 @@ parser.add_argument('--device', default='cuda', type=str,
                     help='cpu or cuda')
 parser.add_argument('--home_path', default=home_dir, type=str,
                     help='Project home directory')
+parser.add_argument(
+    '--variant',
+    default='cap',
+    choices=['cap', 'cut', 'trend', 'cut_paste_same',
+             'cut_paste_other', 'same_trend']
+)
 args = parser.parse_args()
 
 # device = "cuda" if torch.cuda.is_available() else "cpu"
 device = torch.device(args.device)
 experiment_description = args.experiment_description
 data_type = args.selected_dataset
-method = 'CutAddPaste'
+method = "CutAddPaste"
 run_description = args.run_description
 selected_dataset = args.selected_dataset
 visualization = args.visualization
 
 exec(f'from conf.cut_add_paste.{data_type}_Configs import Config as Configs')
 configs = Configs()
+configs.variant = args.variant
 weight_decay = configs.weight
+
+print()
 
 # ##### fix random seeds for reproducibility ########
 SEED = args.seed
 
 print(f'Dataset: {data_type}')
 print(f'Method:  {method}')
+print(f'Variant : {args.variant}')
 print(f'Random Seed:  {SEED}')
 
 # Load datasets
@@ -234,7 +244,7 @@ path = "./results"
 if not os.path.exists(path):
     os.makedirs(path)
 
-summary = os.path.join("results", f"{method}_{selected_dataset}_summary.csv")
+summary = os.path.join("results", f"{method}_{selected_dataset}_{args.variant}_summary.csv")
 if os.path.exists(summary):
     df = pd.read_csv(summary, index_col=0)
 else:

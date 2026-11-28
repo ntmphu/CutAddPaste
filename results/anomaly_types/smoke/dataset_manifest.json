@@ -1,0 +1,22 @@
+{
+  "train": "a82d30401058df38bed4fafdffb068a61f76a8afd04b38bacd9cca3d2af086a7",
+  "val": "9b93c8e59915281441a1bee020a27c42baae7713a9ac49379082f9dd03b870b1",
+  "global_point": "55ade4e00fafc253f140c571fc1d6b2ddb94a60f98d7d15a447866c5cfb76f70",
+  "global_point_reference": "fdcc9df11907407577c886cd118b7f49a5de4755b71481934de0fcf6e3987868",
+  "global_point_labels": "8e2a89ed9ce62023f158a96cb1ce56a37cf05c1d3cf765d3a44d184508adfd16",
+  "contextual_point": "7999ea718459db91c3a3ee55229c81c91efb6abba858f7ac22d1c8f652d7e869",
+  "contextual_point_reference": "25cc9ef0f6edfa9683b0aeab2dd8b2b13ece2798ca5469cfc7de92584d470982",
+  "contextual_point_labels": "e8c6a93e6f1a2757695d4b3e4ddcd29522f8f4b2f7f6377fcdafb202e628775b",
+  "shape": "cae260a67cefcc5e43d08288904876de6cf44e24da70c0cd6c3ca82ff670c916",
+  "shape_reference": "a4fec9ee2ceb6413359789872ede7ea6e254a4983d657a1e2b10dd73e97593c6",
+  "shape_labels": "495b397b0dc8225adb3f75b1e284b5179cc14a189225594e5416ad58672a6da5",
+  "seasonal": "af2ca6e0ca59638e49ed9eef067f95e7db85a7f816296dfa17206c52826ea2e9",
+  "seasonal_reference": "6e3fcca7303a585ead5b0d52c776f93ddf8361a77ec2ae433c0ff2c66a597c13",
+  "seasonal_labels": "9a6a82bcb7c8ec569b1933f884298e30146f01233dfac358184186d685125374",
+  "trend": "cf1f0853975b847a4e6735a7aec20a888f1d1069ea5d97724ae82c74bea129bb",
+  "trend_reference": "5815d49f5afb02fc6bb472602fc15ee60443070320459c581c2ad2b0cb0c1ee9",
+  "trend_labels": "2fe7a07f32d7791ad846a5c67251730762b406318f8f31e03b4eeff0e6cc5e57",
+  "correlation": "5053f6bfd340a1df928e07b2f5de650fff214a767ab54dc93604e1afb3f98590",
+  "correlation_reference": "1657979851955b581d5d72b9157af18ea92e710a2461c7c0d6f9d5864ff0c6e7",
+  "correlation_labels": "1088cf3c28168dfa66aed4041b80a44c8009a851722f843a4fe29cbb675f2eec"
+}

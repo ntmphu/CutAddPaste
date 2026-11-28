@@ -1,0 +1,50 @@
+Training cap seed=0
+Finished cap seed=0 epoch=63 train=8.0s
+Training cap seed=1
+Finished cap seed=1 epoch=76 train=8.2s
+Training cap seed=2
+Finished cap seed=2 epoch=77 train=8.1s
+Training cap seed=3
+Finished cap seed=3 epoch=79 train=8.8s
+Training cap seed=4
+Finished cap seed=4 epoch=79 train=7.7s
+Training pointadd seed=0
+Finished pointadd seed=0 epoch=77 train=8.4s
+Training pointadd seed=1
+Finished pointadd seed=1 epoch=75 train=8.9s
+Training pointadd seed=2
+Finished pointadd seed=2 epoch=73 train=7.6s
+Training pointadd seed=3
+Finished pointadd seed=3 epoch=79 train=8.0s
+Training pointadd seed=4
+Finished pointadd seed=4 epoch=79 train=7.4s
+Training trendadd seed=0
+Finished trendadd seed=0 epoch=77 train=7.5s
+Training trendadd seed=1
+Finished trendadd seed=1 epoch=78 train=8.0s
+Training trendadd seed=2
+Finished trendadd seed=2 epoch=80 train=8.2s
+Training trendadd seed=3
+Finished trendadd seed=3 epoch=79 train=7.5s
+Training trendadd seed=4
+Finished trendadd seed=4 epoch=68 train=7.6s
+Training diff_cutpaste seed=0
+Finished diff_cutpaste seed=0 epoch=67 train=7.7s
+Training diff_cutpaste seed=1
+Finished diff_cutpaste seed=1 epoch=77 train=7.6s
+Training diff_cutpaste seed=2
+Finished diff_cutpaste seed=2 epoch=77 train=7.6s
+Training diff_cutpaste seed=3
+Finished diff_cutpaste seed=3 epoch=78 train=7.7s
+Training diff_cutpaste seed=4
+Finished diff_cutpaste seed=4 epoch=78 train=8.3s
+Training samecap seed=0
+Finished samecap seed=0 epoch=75 train=8.4s
+Training samecap seed=1
+Finished samecap seed=1 epoch=77 train=9.1s
+Training samecap seed=2
+Finished samecap seed=2 epoch=77 train=9.4s
+Training samecap seed=3
+Finished samecap seed=3 epoch=79 train=9.7s
+Training samecap seed=4
+Finished samecap seed=4 epoch=78 train=8.2s

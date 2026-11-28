@@ -1,0 +1,152 @@
+,CutAddPaste0,CutAddPaste1,CutAddPaste2,CutAddPaste3,CutAddPaste4,CutAddPaste5
+Hyper-parameter,"dataset:IOpsCompetition
+input_channels:1
+kernel_size:4
+stride:1
+final_out_channels:32
+project:2
+dropout:0.45
+features_len:6
+window_size:32
+time_step:32
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:1
+rate:0.6
+cut_rate:9
+detect_nu:0.0015
+threshold_determine:floating
+variant:cut","dataset:IOpsCompetition
+input_channels:1
+kernel_size:4
+stride:1
+final_out_channels:32
+project:2
+dropout:0.45
+features_len:6
+window_size:32
+time_step:32
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:1
+rate:0.6
+cut_rate:9
+detect_nu:0.0015
+threshold_determine:floating
+variant:cut","dataset:IOpsCompetition
+input_channels:1
+kernel_size:4
+stride:1
+final_out_channels:32
+project:2
+dropout:0.45
+features_len:6
+window_size:32
+time_step:32
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:1
+rate:0.6
+cut_rate:9
+detect_nu:0.0015
+threshold_determine:floating
+variant:cut","dataset:IOpsCompetition
+input_channels:1
+kernel_size:4
+stride:1
+final_out_channels:32
+project:2
+dropout:0.45
+features_len:6
+window_size:32
+time_step:32
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:1
+rate:0.6
+cut_rate:9
+detect_nu:0.0015
+threshold_determine:floating
+variant:cut","dataset:IOpsCompetition
+input_channels:1
+kernel_size:4
+stride:1
+final_out_channels:32
+project:2
+dropout:0.45
+features_len:6
+window_size:32
+time_step:32
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:1
+rate:0.6
+cut_rate:9
+detect_nu:0.0015
+threshold_determine:floating
+variant:cut","dataset:IOpsCompetition
+input_channels:1
+kernel_size:4
+stride:1
+final_out_channels:32
+project:2
+dropout:0.45
+features_len:6
+window_size:32
+time_step:32
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0001
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:1
+rate:0.6
+cut_rate:9
+detect_nu:0.0015
+threshold_determine:floating
+variant:cut"
+seed,0,1,2,3,4,5
+Train Time,0:40:41.269286,0:41:19.835856,0:40:43.694177,0:41:14.896085,0:41:40.235214,0:40:51.716409
+UCR Accuracy,0.0,0.0,0.0,0.0,0.0,0.0
+Affiliation Precision,0.81122,0.81086,0.82414,0.80005,0.82119,0.81819
+Affiliation Recall,0.88719,0.8912,0.87051,0.8811,0.87449,0.88485
+Affiliation F1,0.84751,0.84914,0.84669,0.83862,0.847,0.85022
+RPA Precision,0.6466,0.64665,0.65528,0.51676,0.61378,0.57716
+RPA Recall,0.6616,0.672,0.6752,0.6784,0.684,0.6792
+RPA F1,0.65401,0.65908,0.66509,0.58665,0.64699,0.62404
+PA Precision,0.78181,0.7856,0.80326,0.79614,0.7919,0.74728
+PA Recall,0.78726,0.7856,0.76834,0.76601,0.75904,0.77531
+PA F1,0.78452,0.7856,0.78541,0.78078,0.77512,0.76104
+Point-wise Precision,0.57133,0.55088,0.59785,0.54327,0.5806,0.56951
+Point-wise Recall,0.52373,0.54796,0.5161,0.51045,0.54033,0.51942
+Point-wise F1,0.54649,0.54942,0.55397,0.52635,0.55974,0.54331
+NAB Score (balanced),0.63824,0.6482,0.65258,0.64272,0.65908,0.65059
+NAB Score (high precision),0.62318,0.63305,0.6375,0.6165,0.64163,0.63006
+NAB Score (high recall),0.64603,0.65614,0.66012,0.65461,0.66739,0.66013

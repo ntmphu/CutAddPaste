@@ -1,0 +1,17 @@
+{
+  "data_seed": 2026,
+  "seeds": [
+    0
+  ],
+  "length": 512,
+  "train_series": 3,
+  "val_series": 2,
+  "test_series": 2,
+  "train_stride": 16,
+  "score_stride": 1,
+  "epochs": 2,
+  "batch_size": 32,
+  "threads": 2,
+  "trend_rate": 0.1,
+  "target_fpr": 0.01
+}

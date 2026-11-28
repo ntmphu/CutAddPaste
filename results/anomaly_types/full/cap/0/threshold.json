@@ -1,0 +1,7 @@
+{
+  "threshold": 0.0023560121189802885,
+  "target_fpr": 0.01,
+  "validation_fpr": 0.00998769987699877,
+  "quantile": "higher",
+  "comparison": ">"
+}

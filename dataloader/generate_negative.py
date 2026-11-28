@@ -128,7 +128,7 @@ def cut_paste_outliers_same_trend(train_x, configs):
         cut_random = int(random.uniform(0, train_x.shape[0]))
         cut_data = train_x[cut_random, :, :]
         from_position = int(np.random.rand() * (train_x.shape[1] - radius))
-        cut_data = cut_data[from_position:from_position + radius, :]
+        cut_data = cut_data[from_position:from_position + radius, :].copy()
         factor = np.random.rand() * configs.trend_rate
         slope = np.random.choice([-1, 1]) * factor * np.arange(radius)
         slope = slope.reshape(-1, 1)
@@ -148,7 +148,7 @@ def cut_add_paste_outlier(train_x, configs):
         cut_random = int(random.uniform(0, train_x.shape[0]))
         cut_data = train_x[cut_random, :, :]
         from_position = int(np.random.rand() * (train_x.shape[1] - radius))
-        cut_data = cut_data[from_position:from_position + radius, :]
+        cut_data = cut_data[from_position:from_position + radius, :].copy()
         if cut_data.shape[1] > 1:
             elements = np.arange(0, cut_data.shape[1])
             if configs.dim > 1:

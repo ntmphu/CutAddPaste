@@ -1,0 +1,12 @@
+{
+  "config_hash": "b78dd3b1fe31210d4f856a9479edad26fa3cb432e4939b4ff4d5b1ae1ecda98a",
+  "commit": "e5b5f201dc3326cca0012f7303a4c4c7055a6054",
+  "python": "3.10.14",
+  "torch": "2.7.0+cu128",
+  "numpy": "1.22.1",
+  "merlion": "1.1.1",
+  "scikit_learn": "1.0.2",
+  "matplotlib": "3.5.1",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5090"
+}

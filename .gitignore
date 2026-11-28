@@ -12,3 +12,5 @@ sandbox
 # build files
 .ipynb_checkpoints
 venv/
+/data/iops_competition/phase2_test.csv
+/data/iops_competition/phase2_train.csv
