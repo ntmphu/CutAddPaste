@@ -1,0 +1,1818 @@
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 10000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 28501
+Data loaded ...
+Training started ....
+
+Epoch : 1
+Train Loss     : 0.7066	 | 
+Valid Loss     : 0.6944	  | 
+Test Loss     : 0.6932	  | 
+
+
+Epoch : 2
+Train Loss     : 0.6784	 | 
+Valid Loss     : 0.6859	  | 
+Test Loss     : 0.6847	  | 
+
+
+Epoch : 3
+Train Loss     : 0.6472	 | 
+Valid Loss     : 0.6553	  | 
+Test Loss     : 0.6530	  | 
+
+
+Epoch : 4
+Train Loss     : 0.6360	 | 
+Valid Loss     : 0.6135	  | 
+Test Loss     : 0.6087	  | 
+
+
+Epoch : 5
+Train Loss     : 0.6086	 | 
+Valid Loss     : 0.5922	  | 
+Test Loss     : 0.5859	  | 
+
+
+Epoch : 6
+Train Loss     : 0.5999	 | 
+Valid Loss     : 0.5379	  | 
+Test Loss     : 0.5304	  | 
+
+
+Epoch : 7
+Train Loss     : 0.5956	 | 
+Valid Loss     : 0.4736	  | 
+Test Loss     : 0.4646	  | 
+
+
+Epoch : 8
+Train Loss     : 0.5713	 | 
+Valid Loss     : 0.4283	  | 
+Test Loss     : 0.4188	  | 
+
+
+Epoch : 9
+Train Loss     : 0.5424	 | 
+Valid Loss     : 0.3860	  | 
+Test Loss     : 0.3768	  | 
+
+
+Epoch : 10
+Train Loss     : 0.5275	 | 
+Valid Loss     : 0.3122	  | 
+Test Loss     : 0.3028	  | 
+
+
+Epoch : 11
+Train Loss     : 0.5185	 | 
+Valid Loss     : 0.2718	  | 
+Test Loss     : 0.2628	  | 
+
+
+Epoch : 12
+Train Loss     : 0.4942	 | 
+Valid Loss     : 0.2517	  | 
+Test Loss     : 0.2418	  | 
+
+
+Epoch : 13
+Train Loss     : 0.4763	 | 
+Valid Loss     : 0.2131	  | 
+Test Loss     : 0.2021	  | 
+
+
+Epoch : 14
+Train Loss     : 0.4570	 | 
+Valid Loss     : 0.1778	  | 
+Test Loss     : 0.1664	  | 
+
+
+Epoch : 15
+Train Loss     : 0.4476	 | 
+Valid Loss     : 0.1613	  | 
+Test Loss     : 0.1504	  | 
+
+
+Epoch : 16
+Train Loss     : 0.4343	 | 
+Valid Loss     : 0.1364	  | 
+Test Loss     : 0.1258	  | 
+
+
+Epoch : 17
+Train Loss     : 0.4286	 | 
+Valid Loss     : 0.1306	  | 
+Test Loss     : 0.1196	  | 
+
+
+Epoch : 18
+Train Loss     : 0.3981	 | 
+Valid Loss     : 0.1459	  | 
+Test Loss     : 0.1354	  | 
+
+
+Epoch : 19
+Train Loss     : 0.3892	 | 
+Valid Loss     : 0.1328	  | 
+Test Loss     : 0.1225	  | 
+
+
+Epoch : 20
+Train Loss     : 0.3883	 | 
+Valid Loss     : 0.1235	  | 
+Test Loss     : 0.1140	  | 
+
+
+Epoch : 21
+Train Loss     : 0.3689	 | 
+Valid Loss     : 0.1243	  | 
+Test Loss     : 0.1147	  | 
+
+
+Epoch : 22
+Train Loss     : 0.3424	 | 
+Valid Loss     : 0.1177	  | 
+Test Loss     : 0.1073	  | 
+
+
+Epoch : 23
+Train Loss     : 0.3539	 | 
+Valid Loss     : 0.1211	  | 
+Test Loss     : 0.1108	  | 
+
+
+Epoch : 24
+Train Loss     : 0.3324	 | 
+Valid Loss     : 0.1227	  | 
+Test Loss     : 0.1108	  | 
+
+
+Epoch : 25
+Train Loss     : 0.3358	 | 
+Valid Loss     : 0.1184	  | 
+Test Loss     : 0.1040	  | 
+
+
+Epoch : 26
+Train Loss     : 0.3241	 | 
+Valid Loss     : 0.1216	  | 
+Test Loss     : 0.1087	  | 
+
+
+Epoch : 27
+Train Loss     : 0.3184	 | 
+Valid Loss     : 0.1226	  | 
+Test Loss     : 0.1104	  | 
+
+
+Epoch : 28
+Train Loss     : 0.3013	 | 
+Valid Loss     : 0.1169	  | 
+Test Loss     : 0.1054	  | 
+
+
+Epoch : 29
+Train Loss     : 0.3101	 | 
+Valid Loss     : 0.1449	  | 
+Test Loss     : 0.1350	  | 
+
+
+Epoch : 30
+Train Loss     : 0.3133	 | 
+Valid Loss     : 0.1580	  | 
+Test Loss     : 0.1493	  | 
+
+
+Epoch : 31
+Train Loss     : 0.3006	 | 
+Valid Loss     : 0.1451	  | 
+Test Loss     : 0.1382	  | 
+
+
+Epoch : 32
+Train Loss     : 0.2855	 | 
+Valid Loss     : 0.1507	  | 
+Test Loss     : 0.1444	  | 
+
+
+Epoch : 33
+Train Loss     : 0.2868	 | 
+Valid Loss     : 0.1633	  | 
+Test Loss     : 0.1594	  | 
+
+
+Epoch : 34
+Train Loss     : 0.2755	 | 
+Valid Loss     : 0.1516	  | 
+Test Loss     : 0.1466	  | 
+
+
+Epoch : 35
+Train Loss     : 0.2738	 | 
+Valid Loss     : 0.2015	  | 
+Test Loss     : 0.2009	  | 
+
+
+Epoch : 36
+Train Loss     : 0.2759	 | 
+Valid Loss     : 0.1599	  | 
+Test Loss     : 0.1544	  | 
+
+
+Epoch : 37
+Train Loss     : 0.2805	 | 
+Valid Loss     : 0.1303	  | 
+Test Loss     : 0.1199	  | 
+
+
+Epoch : 38
+Train Loss     : 0.2519	 | 
+Valid Loss     : 0.1748	  | 
+Test Loss     : 0.1687	  | 
+
+
+Epoch : 39
+Train Loss     : 0.2743	 | 
+Valid Loss     : 0.1384	  | 
+Test Loss     : 0.1285	  | 
+
+
+Epoch : 40
+Train Loss     : 0.2548	 | 
+Valid Loss     : 0.1419	  | 
+Test Loss     : 0.1322	  | 
+
+
+Epoch : 41
+Train Loss     : 0.2631	 | 
+Valid Loss     : 0.1654	  | 
+Test Loss     : 0.1576	  | 
+
+
+Epoch : 42
+Train Loss     : 0.2372	 | 
+Valid Loss     : 0.1401	  | 
+Test Loss     : 0.1276	  | 
+
+
+Epoch : 43
+Train Loss     : 0.2500	 | 
+Valid Loss     : 0.1632	  | 
+Test Loss     : 0.1517	  | 
+
+
+Epoch : 44
+Train Loss     : 0.2503	 | 
+Valid Loss     : 0.1748	  | 
+Test Loss     : 0.1646	  | 
+
+
+Epoch : 45
+Train Loss     : 0.2379	 | 
+Valid Loss     : 0.2051	  | 
+Test Loss     : 0.1984	  | 
+
+
+Epoch : 46
+Train Loss     : 0.2259	 | 
+Valid Loss     : 0.2350	  | 
+Test Loss     : 0.2299	  | 
+
+
+Epoch : 47
+Train Loss     : 0.2306	 | 
+Valid Loss     : 0.1706	  | 
+Test Loss     : 0.1591	  | 
+
+
+Epoch : 48
+Train Loss     : 0.2241	 | 
+Valid Loss     : 0.2057	  | 
+Test Loss     : 0.1958	  | 
+
+
+Epoch : 49
+Train Loss     : 0.2090	 | 
+Valid Loss     : 0.1825	  | 
+Test Loss     : 0.1721	  | 
+
+
+Epoch : 50
+Train Loss     : 0.2046	 | 
+Valid Loss     : 0.1804	  | 
+Test Loss     : 0.1697	  | 
+
+
+Epoch : 51
+Train Loss     : 0.2000	 | 
+Valid Loss     : 0.1955	  | 
+Test Loss     : 0.1840	  | 
+
+
+Epoch : 52
+Train Loss     : 0.2280	 | 
+Valid Loss     : 0.2085	  | 
+Test Loss     : 0.1969	  | 
+
+
+Epoch : 53
+Train Loss     : 0.2082	 | 
+Valid Loss     : 0.2089	  | 
+Test Loss     : 0.1957	  | 
+
+
+Epoch : 54
+Train Loss     : 0.1932	 | 
+Valid Loss     : 0.2005	  | 
+Test Loss     : 0.1878	  | 
+
+
+Epoch : 55
+Train Loss     : 0.2340	 | 
+Valid Loss     : 0.2583	  | 
+Test Loss     : 0.2487	  | 
+
+
+Epoch : 56
+Train Loss     : 0.1989	 | 
+Valid Loss     : 0.2471	  | 
+Test Loss     : 0.2376	  | 
+
+
+Epoch : 57
+Train Loss     : 0.2021	 | 
+Valid Loss     : 0.2177	  | 
+Test Loss     : 0.2065	  | 
+
+
+Epoch : 58
+Train Loss     : 0.2180	 | 
+Valid Loss     : 0.2466	  | 
+Test Loss     : 0.2379	  | 
+
+
+Epoch : 59
+Train Loss     : 0.1951	 | 
+Valid Loss     : 0.2436	  | 
+Test Loss     : 0.2389	  | 
+
+
+Epoch : 60
+Train Loss     : 0.1894	 | 
+Valid Loss     : 0.2290	  | 
+Test Loss     : 0.2254	  | 
+
+
+Epoch : 61
+Train Loss     : 0.1877	 | 
+Valid Loss     : 0.2170	  | 
+Test Loss     : 0.2123	  | 
+
+
+Epoch : 62
+Train Loss     : 0.1878	 | 
+Valid Loss     : 0.2822	  | 
+Test Loss     : 0.2797	  | 
+
+
+Epoch : 63
+Train Loss     : 0.1979	 | 
+Valid Loss     : 0.2461	  | 
+Test Loss     : 0.2413	  | 
+
+
+Epoch : 64
+Train Loss     : 0.1789	 | 
+Valid Loss     : 0.2917	  | 
+Test Loss     : 0.2905	  | 
+
+
+Epoch : 65
+Train Loss     : 0.1916	 | 
+Valid Loss     : 0.2970	  | 
+Test Loss     : 0.2997	  | 
+
+
+Epoch : 66
+Train Loss     : 0.1774	 | 
+Valid Loss     : 0.1921	  | 
+Test Loss     : 0.1884	  | 
+
+
+Epoch : 67
+Train Loss     : 0.1905	 | 
+Valid Loss     : 0.1922	  | 
+Test Loss     : 0.1854	  | 
+
+
+Epoch : 68
+Train Loss     : 0.1872	 | 
+Valid Loss     : 0.2318	  | 
+Test Loss     : 0.2260	  | 
+
+
+Epoch : 69
+Train Loss     : 0.1937	 | 
+Valid Loss     : 0.2484	  | 
+Test Loss     : 0.2443	  | 
+
+
+Epoch : 70
+Train Loss     : 0.1914	 | 
+Valid Loss     : 0.2909	  | 
+Test Loss     : 0.2892	  | 
+
+
+Epoch : 71
+Train Loss     : 0.1835	 | 
+Valid Loss     : 0.2151	  | 
+Test Loss     : 0.2094	  | 
+
+
+Epoch : 72
+Train Loss     : 0.1862	 | 
+Valid Loss     : 0.3052	  | 
+Test Loss     : 0.3091	  | 
+
+
+Epoch : 73
+Train Loss     : 0.1859	 | 
+Valid Loss     : 0.2850	  | 
+Test Loss     : 0.2845	  | 
+
+
+Epoch : 74
+Train Loss     : 0.1735	 | 
+Valid Loss     : 0.2099	  | 
+Test Loss     : 0.2022	  | 
+
+
+Epoch : 75
+Train Loss     : 0.1857	 | 
+Valid Loss     : 0.2539	  | 
+Test Loss     : 0.2469	  | 
+
+
+Epoch : 76
+Train Loss     : 0.1572	 | 
+Valid Loss     : 0.2814	  | 
+Test Loss     : 0.2724	  | 
+
+
+Epoch : 77
+Train Loss     : 0.1712	 | 
+Valid Loss     : 0.2667	  | 
+Test Loss     : 0.2530	  | 
+
+
+Epoch : 78
+Train Loss     : 0.1637	 | 
+Valid Loss     : 0.3229	  | 
+Test Loss     : 0.3077	  | 
+
+
+Epoch : 79
+Train Loss     : 0.1717	 | 
+Valid Loss     : 0.4052	  | 
+Test Loss     : 0.3889	  | 
+
+
+Epoch : 80
+Train Loss     : 0.1697	 | 
+Valid Loss     : 0.2445	  | 
+Test Loss     : 0.2343	  | 
+
+
+Epoch : 81
+Train Loss     : 0.1626	 | 
+Valid Loss     : 0.1985	  | 
+Test Loss     : 0.1900	  | 
+
+
+Epoch : 82
+Train Loss     : 0.1554	 | 
+Valid Loss     : 0.2498	  | 
+Test Loss     : 0.2473	  | 
+
+
+Epoch : 83
+Train Loss     : 0.1677	 | 
+Valid Loss     : 0.2380	  | 
+Test Loss     : 0.2344	  | 
+
+
+Epoch : 84
+Train Loss     : 0.1540	 | 
+Valid Loss     : 0.1927	  | 
+Test Loss     : 0.1807	  | 
+
+
+Epoch : 85
+Train Loss     : 0.1671	 | 
+Valid Loss     : 0.2892	  | 
+Test Loss     : 0.2763	  | 
+
+
+Epoch : 86
+Train Loss     : 0.1594	 | 
+Valid Loss     : 0.2831	  | 
+Test Loss     : 0.2721	  | 
+
+
+Epoch : 87
+Train Loss     : 0.1561	 | 
+Valid Loss     : 0.2233	  | 
+Test Loss     : 0.2133	  | 
+
+
+Epoch : 88
+Train Loss     : 0.1600	 | 
+Valid Loss     : 0.2372	  | 
+Test Loss     : 0.2314	  | 
+
+
+Epoch : 89
+Train Loss     : 0.1586	 | 
+Valid Loss     : 0.2694	  | 
+Test Loss     : 0.2692	  | 
+
+
+Epoch : 90
+Train Loss     : 0.1517	 | 
+Valid Loss     : 0.2247	  | 
+Test Loss     : 0.2194	  | 
+
+
+Epoch : 91
+Train Loss     : 0.1457	 | 
+Valid Loss     : 0.2466	  | 
+Test Loss     : 0.2451	  | 
+
+
+Epoch : 92
+Train Loss     : 0.1424	 | 
+Valid Loss     : 0.2789	  | 
+Test Loss     : 0.2750	  | 
+
+
+Epoch : 93
+Train Loss     : 0.1503	 | 
+Valid Loss     : 0.2934	  | 
+Test Loss     : 0.2847	  | 
+
+
+Epoch : 94
+Train Loss     : 0.1369	 | 
+Valid Loss     : 0.2574	  | 
+Test Loss     : 0.2457	  | 
+
+
+Epoch : 95
+Train Loss     : 0.1548	 | 
+Valid Loss     : 0.2401	  | 
+Test Loss     : 0.2295	  | 
+
+
+Epoch : 96
+Train Loss     : 0.1316	 | 
+Valid Loss     : 0.2423	  | 
+Test Loss     : 0.2347	  | 
+
+
+Epoch : 97
+Train Loss     : 0.1390	 | 
+Valid Loss     : 0.3020	  | 
+Test Loss     : 0.3002	  | 
+
+
+Epoch : 98
+Train Loss     : 0.1413	 | 
+Valid Loss     : 0.2668	  | 
+Test Loss     : 0.2642	  | 
+
+
+Epoch : 99
+Train Loss     : 0.1295	 | 
+Valid Loss     : 0.2579	  | 
+Test Loss     : 0.2517	  | 
+
+
+Epoch : 100
+Train Loss     : 0.1352	 | 
+Valid Loss     : 0.2544	  | 
+Test Loss     : 0.2472	  | 
+
+
+Epoch : 101
+Train Loss     : 0.1332	 | 
+Valid Loss     : 0.2418	  | 
+Test Loss     : 0.2337	  | 
+
+
+Epoch : 102
+Train Loss     : 0.1264	 | 
+Valid Loss     : 0.2454	  | 
+Test Loss     : 0.2390	  | 
+
+
+Epoch : 103
+Train Loss     : 0.1366	 | 
+Valid Loss     : 0.2475	  | 
+Test Loss     : 0.2408	  | 
+
+
+Epoch : 104
+Train Loss     : 0.1353	 | 
+Valid Loss     : 0.2309	  | 
+Test Loss     : 0.2223	  | 
+
+
+Epoch : 105
+Train Loss     : 0.1324	 | 
+Valid Loss     : 0.2735	  | 
+Test Loss     : 0.2682	  | 
+
+
+Epoch : 106
+Train Loss     : 0.1254	 | 
+Valid Loss     : 0.2379	  | 
+Test Loss     : 0.2341	  | 
+
+
+Epoch : 107
+Train Loss     : 0.1318	 | 
+Valid Loss     : 0.2153	  | 
+Test Loss     : 0.2070	  | 
+
+
+Epoch : 108
+Train Loss     : 0.1391	 | 
+Valid Loss     : 0.2793	  | 
+Test Loss     : 0.2751	  | 
+
+
+Epoch : 109
+Train Loss     : 0.1188	 | 
+Valid Loss     : 0.2519	  | 
+Test Loss     : 0.2449	  | 
+
+
+Epoch : 110
+Train Loss     : 0.1375	 | 
+Valid Loss     : 0.2801	  | 
+Test Loss     : 0.2752	  | 
+
+
+Epoch : 111
+Train Loss     : 0.1195	 | 
+Valid Loss     : 0.2834	  | 
+Test Loss     : 0.2856	  | 
+
+
+Epoch : 112
+Train Loss     : 0.1260	 | 
+Valid Loss     : 0.2303	  | 
+Test Loss     : 0.2291	  | 
+
+
+Epoch : 113
+Train Loss     : 0.1249	 | 
+Valid Loss     : 0.2339	  | 
+Test Loss     : 0.2321	  | 
+
+
+Epoch : 114
+Train Loss     : 0.1167	 | 
+Valid Loss     : 0.2246	  | 
+Test Loss     : 0.2207	  | 
+
+
+Epoch : 115
+Train Loss     : 0.1133	 | 
+Valid Loss     : 0.2132	  | 
+Test Loss     : 0.2082	  | 
+
+
+Epoch : 116
+Train Loss     : 0.1162	 | 
+Valid Loss     : 0.2436	  | 
+Test Loss     : 0.2423	  | 
+
+
+Epoch : 117
+Train Loss     : 0.1072	 | 
+Valid Loss     : 0.2605	  | 
+Test Loss     : 0.2604	  | 
+
+
+Epoch : 118
+Train Loss     : 0.1141	 | 
+Valid Loss     : 0.2518	  | 
+Test Loss     : 0.2491	  | 
+
+
+Epoch : 119
+Train Loss     : 0.1144	 | 
+Valid Loss     : 0.2549	  | 
+Test Loss     : 0.2504	  | 
+
+
+Epoch : 120
+Train Loss     : 0.1204	 | 
+Valid Loss     : 0.2932	  | 
+Test Loss     : 0.2865	  | 
+
+
+Epoch : 121
+Train Loss     : 0.1185	 | 
+Valid Loss     : 0.2788	  | 
+Test Loss     : 0.2687	  | 
+
+
+Epoch : 122
+Train Loss     : 0.1216	 | 
+Valid Loss     : 0.3602	  | 
+Test Loss     : 0.3544	  | 
+
+
+Epoch : 123
+Train Loss     : 0.1098	 | 
+Valid Loss     : 0.3284	  | 
+Test Loss     : 0.3322	  | 
+
+
+Epoch : 124
+Train Loss     : 0.1061	 | 
+Valid Loss     : 0.2758	  | 
+Test Loss     : 0.2833	  | 
+
+
+Epoch : 125
+Train Loss     : 0.1179	 | 
+Valid Loss     : 0.3807	  | 
+Test Loss     : 0.3963	  | 
+
+
+Epoch : 126
+Train Loss     : 0.1076	 | 
+Valid Loss     : 0.3262	  | 
+Test Loss     : 0.3312	  | 
+
+
+Epoch : 127
+Train Loss     : 0.0946	 | 
+Valid Loss     : 0.2714	  | 
+Test Loss     : 0.2689	  | 
+
+
+Epoch : 128
+Train Loss     : 0.1151	 | 
+Valid Loss     : 0.3213	  | 
+Test Loss     : 0.3238	  | 
+
+
+Epoch : 129
+Train Loss     : 0.1210	 | 
+Valid Loss     : 0.2892	  | 
+Test Loss     : 0.2939	  | 
+
+
+Epoch : 130
+Train Loss     : 0.1114	 | 
+Valid Loss     : 0.2469	  | 
+Test Loss     : 0.2490	  | 
+
+
+Epoch : 131
+Train Loss     : 0.1075	 | 
+Valid Loss     : 0.3581	  | 
+Test Loss     : 0.3728	  | 
+
+
+Epoch : 132
+Train Loss     : 0.1035	 | 
+Valid Loss     : 0.3284	  | 
+Test Loss     : 0.3407	  | 
+
+
+Epoch : 133
+Train Loss     : 0.1005	 | 
+Valid Loss     : 0.1994	  | 
+Test Loss     : 0.1968	  | 
+
+
+Epoch : 134
+Train Loss     : 0.1100	 | 
+Valid Loss     : 0.2272	  | 
+Test Loss     : 0.2272	  | 
+
+
+Epoch : 135
+Train Loss     : 0.1108	 | 
+Valid Loss     : 0.2711	  | 
+Test Loss     : 0.2733	  | 
+
+
+Epoch : 136
+Train Loss     : 0.1024	 | 
+Valid Loss     : 0.2048	  | 
+Test Loss     : 0.2005	  | 
+
+
+Epoch : 137
+Train Loss     : 0.1150	 | 
+Valid Loss     : 0.2024	  | 
+Test Loss     : 0.1974	  | 
+
+
+Epoch : 138
+Train Loss     : 0.0996	 | 
+Valid Loss     : 0.2629	  | 
+Test Loss     : 0.2616	  | 
+
+
+Epoch : 139
+Train Loss     : 0.1363	 | 
+Valid Loss     : 0.2501	  | 
+Test Loss     : 0.2480	  | 
+
+
+Epoch : 140
+Train Loss     : 0.1036	 | 
+Valid Loss     : 0.2326	  | 
+Test Loss     : 0.2296	  | 
+
+
+Epoch : 141
+Train Loss     : 0.0975	 | 
+Valid Loss     : 0.2209	  | 
+Test Loss     : 0.2173	  | 
+
+
+Epoch : 142
+Train Loss     : 0.1064	 | 
+Valid Loss     : 0.2187	  | 
+Test Loss     : 0.2150	  | 
+
+
+Epoch : 143
+Train Loss     : 0.1118	 | 
+Valid Loss     : 0.2244	  | 
+Test Loss     : 0.2208	  | 
+
+
+Epoch : 144
+Train Loss     : 0.1114	 | 
+Valid Loss     : 0.2342	  | 
+Test Loss     : 0.2312	  | 
+
+
+Epoch : 145
+Train Loss     : 0.0886	 | 
+Valid Loss     : 0.2398	  | 
+Test Loss     : 0.2372	  | 
+
+
+Epoch : 146
+Train Loss     : 0.1042	 | 
+Valid Loss     : 0.2425	  | 
+Test Loss     : 0.2405	  | 
+
+
+Epoch : 147
+Train Loss     : 0.0888	 | 
+Valid Loss     : 0.2460	  | 
+Test Loss     : 0.2441	  | 
+
+
+Epoch : 148
+Train Loss     : 0.1012	 | 
+Valid Loss     : 0.2507	  | 
+Test Loss     : 0.2493	  | 
+
+
+Epoch : 149
+Train Loss     : 0.0950	 | 
+Valid Loss     : 0.2496	  | 
+Test Loss     : 0.2482	  | 
+
+
+Epoch : 150
+Train Loss     : 0.0971	 | 
+Valid Loss     : 0.2441	  | 
+Test Loss     : 0.2422	  | 
+
+
+Epoch : 151
+Train Loss     : 0.0938	 | 
+Valid Loss     : 0.2330	  | 
+Test Loss     : 0.2307	  | 
+
+
+Epoch : 152
+Train Loss     : 0.1041	 | 
+Valid Loss     : 0.2340	  | 
+Test Loss     : 0.2314	  | 
+
+
+Epoch : 153
+Train Loss     : 0.0939	 | 
+Valid Loss     : 0.2337	  | 
+Test Loss     : 0.2312	  | 
+
+
+Epoch : 154
+Train Loss     : 0.0909	 | 
+Valid Loss     : 0.2352	  | 
+Test Loss     : 0.2330	  | 
+
+
+Epoch : 155
+Train Loss     : 0.0966	 | 
+Valid Loss     : 0.2285	  | 
+Test Loss     : 0.2263	  | 
+
+
+Epoch : 156
+Train Loss     : 0.0930	 | 
+Valid Loss     : 0.2284	  | 
+Test Loss     : 0.2260	  | 
+
+
+Epoch : 157
+Train Loss     : 0.0883	 | 
+Valid Loss     : 0.2337	  | 
+Test Loss     : 0.2314	  | 
+
+
+Epoch : 158
+Train Loss     : 0.0884	 | 
+Valid Loss     : 0.2355	  | 
+Test Loss     : 0.2333	  | 
+
+
+Epoch : 159
+Train Loss     : 0.0973	 | 
+Valid Loss     : 0.2370	  | 
+Test Loss     : 0.2352	  | 
+
+
+Epoch : 160
+Train Loss     : 0.0954	 | 
+Valid Loss     : 0.2460	  | 
+Test Loss     : 0.2447	  | 
+
+
+Epoch : 161
+Train Loss     : 0.0867	 | 
+Valid Loss     : 0.2506	  | 
+Test Loss     : 0.2494	  | 
+
+
+Epoch : 162
+Train Loss     : 0.0933	 | 
+Valid Loss     : 0.2531	  | 
+Test Loss     : 0.2521	  | 
+
+
+Epoch : 163
+Train Loss     : 0.0889	 | 
+Valid Loss     : 0.2491	  | 
+Test Loss     : 0.2479	  | 
+
+
+Epoch : 164
+Train Loss     : 0.0920	 | 
+Valid Loss     : 0.2453	  | 
+Test Loss     : 0.2442	  | 
+
+
+Epoch : 165
+Train Loss     : 0.0965	 | 
+Valid Loss     : 0.2478	  | 
+Test Loss     : 0.2468	  | 
+
+
+Epoch : 166
+Train Loss     : 0.0932	 | 
+Valid Loss     : 0.2477	  | 
+Test Loss     : 0.2465	  | 
+
+
+Epoch : 167
+Train Loss     : 0.0932	 | 
+Valid Loss     : 0.2465	  | 
+Test Loss     : 0.2457	  | 
+
+
+Epoch : 168
+Train Loss     : 0.0857	 | 
+Valid Loss     : 0.2490	  | 
+Test Loss     : 0.2481	  | 
+
+
+Epoch : 169
+Train Loss     : 0.0986	 | 
+Valid Loss     : 0.2513	  | 
+Test Loss     : 0.2500	  | 
+
+
+Epoch : 170
+Train Loss     : 0.0905	 | 
+Valid Loss     : 0.2560	  | 
+Test Loss     : 0.2550	  | 
+
+
+Epoch : 171
+Train Loss     : 0.1043	 | 
+Valid Loss     : 0.2572	  | 
+Test Loss     : 0.2563	  | 
+
+
+Epoch : 172
+Train Loss     : 0.1009	 | 
+Valid Loss     : 0.2558	  | 
+Test Loss     : 0.2551	  | 
+
+
+Epoch : 173
+Train Loss     : 0.0964	 | 
+Valid Loss     : 0.2510	  | 
+Test Loss     : 0.2504	  | 
+
+
+Epoch : 174
+Train Loss     : 0.0865	 | 
+Valid Loss     : 0.2468	  | 
+Test Loss     : 0.2462	  | 
+
+
+Epoch : 175
+Train Loss     : 0.0857	 | 
+Valid Loss     : 0.2470	  | 
+Test Loss     : 0.2463	  | 
+
+
+Epoch : 176
+Train Loss     : 0.0875	 | 
+Valid Loss     : 0.2427	  | 
+Test Loss     : 0.2420	  | 
+
+
+Epoch : 177
+Train Loss     : 0.0877	 | 
+Valid Loss     : 0.2383	  | 
+Test Loss     : 0.2376	  | 
+
+
+Epoch : 178
+Train Loss     : 0.1036	 | 
+Valid Loss     : 0.2418	  | 
+Test Loss     : 0.2410	  | 
+
+
+Epoch : 179
+Train Loss     : 0.1025	 | 
+Valid Loss     : 0.2402	  | 
+Test Loss     : 0.2394	  | 
+
+
+Epoch : 180
+Train Loss     : 0.0996	 | 
+Valid Loss     : 0.2452	  | 
+Test Loss     : 0.2442	  | 
+
+
+Epoch : 181
+Train Loss     : 0.0870	 | 
+Valid Loss     : 0.2509	  | 
+Test Loss     : 0.2498	  | 
+
+
+Epoch : 182
+Train Loss     : 0.1105	 | 
+Valid Loss     : 0.2465	  | 
+Test Loss     : 0.2459	  | 
+
+
+Epoch : 183
+Train Loss     : 0.0939	 | 
+Valid Loss     : 0.2457	  | 
+Test Loss     : 0.2451	  | 
+
+
+Epoch : 184
+Train Loss     : 0.0954	 | 
+Valid Loss     : 0.2511	  | 
+Test Loss     : 0.2502	  | 
+
+
+Epoch : 185
+Train Loss     : 0.1030	 | 
+Valid Loss     : 0.2497	  | 
+Test Loss     : 0.2490	  | 
+
+
+Epoch : 186
+Train Loss     : 0.0841	 | 
+Valid Loss     : 0.2483	  | 
+Test Loss     : 0.2475	  | 
+
+
+Epoch : 187
+Train Loss     : 0.0984	 | 
+Valid Loss     : 0.2393	  | 
+Test Loss     : 0.2386	  | 
+
+
+Epoch : 188
+Train Loss     : 0.1061	 | 
+Valid Loss     : 0.2445	  | 
+Test Loss     : 0.2438	  | 
+
+
+Epoch : 189
+Train Loss     : 0.0888	 | 
+Valid Loss     : 0.2445	  | 
+Test Loss     : 0.2434	  | 
+
+
+Epoch : 190
+Train Loss     : 0.0924	 | 
+Valid Loss     : 0.2419	  | 
+Test Loss     : 0.2410	  | 
+
+
+Epoch : 191
+Train Loss     : 0.0916	 | 
+Valid Loss     : 0.2431	  | 
+Test Loss     : 0.2417	  | 
+
+
+Epoch : 192
+Train Loss     : 0.0880	 | 
+Valid Loss     : 0.2437	  | 
+Test Loss     : 0.2423	  | 
+
+
+Epoch : 193
+Train Loss     : 0.1054	 | 
+Valid Loss     : 0.2488	  | 
+Test Loss     : 0.2478	  | 
+
+
+Epoch : 194
+Train Loss     : 0.0986	 | 
+Valid Loss     : 0.2487	  | 
+Test Loss     : 0.2479	  | 
+
+
+Epoch : 195
+Train Loss     : 0.0917	 | 
+Valid Loss     : 0.2415	  | 
+Test Loss     : 0.2403	  | 
+
+
+Epoch : 196
+Train Loss     : 0.0872	 | 
+Valid Loss     : 0.2454	  | 
+Test Loss     : 0.2443	  | 
+
+
+Epoch : 197
+Train Loss     : 0.0875	 | 
+Valid Loss     : 0.2442	  | 
+Test Loss     : 0.2431	  | 
+
+
+Epoch : 198
+Train Loss     : 0.0997	 | 
+Valid Loss     : 0.2384	  | 
+Test Loss     : 0.2372	  | 
+
+
+Epoch : 199
+Train Loss     : 0.0912	 | 
+Valid Loss     : 0.2404	  | 
+Test Loss     : 0.2393	  | 
+
+
+Epoch : 200
+Train Loss     : 0.0857	 | 
+Valid Loss     : 0.2417	  | 
+Test Loss     : 0.2406	  | 
+
+
+Epoch : 201
+Train Loss     : 0.0832	 | 
+Valid Loss     : 0.2441	  | 
+Test Loss     : 0.2434	  | 
+
+
+Epoch : 202
+Train Loss     : 0.0923	 | 
+Valid Loss     : 0.2420	  | 
+Test Loss     : 0.2411	  | 
+
+
+Epoch : 203
+Train Loss     : 0.0784	 | 
+Valid Loss     : 0.2453	  | 
+Test Loss     : 0.2445	  | 
+
+
+Epoch : 204
+Train Loss     : 0.1096	 | 
+Valid Loss     : 0.2475	  | 
+Test Loss     : 0.2470	  | 
+
+
+Epoch : 205
+Train Loss     : 0.0896	 | 
+Valid Loss     : 0.2512	  | 
+Test Loss     : 0.2503	  | 
+
+
+Epoch : 206
+Train Loss     : 0.0940	 | 
+Valid Loss     : 0.2531	  | 
+Test Loss     : 0.2520	  | 
+
+
+Epoch : 207
+Train Loss     : 0.0942	 | 
+Valid Loss     : 0.2472	  | 
+Test Loss     : 0.2458	  | 
+
+
+Epoch : 208
+Train Loss     : 0.0889	 | 
+Valid Loss     : 0.2420	  | 
+Test Loss     : 0.2406	  | 
+
+
+Epoch : 209
+Train Loss     : 0.0932	 | 
+Valid Loss     : 0.2440	  | 
+Test Loss     : 0.2429	  | 
+
+
+Epoch : 210
+Train Loss     : 0.0998	 | 
+Valid Loss     : 0.2349	  | 
+Test Loss     : 0.2339	  | 
+
+
+Epoch : 211
+Train Loss     : 0.0894	 | 
+Valid Loss     : 0.2410	  | 
+Test Loss     : 0.2400	  | 
+
+
+Epoch : 212
+Train Loss     : 0.0912	 | 
+Valid Loss     : 0.2385	  | 
+Test Loss     : 0.2372	  | 
+
+
+Epoch : 213
+Train Loss     : 0.0847	 | 
+Valid Loss     : 0.2348	  | 
+Test Loss     : 0.2332	  | 
+
+
+Epoch : 214
+Train Loss     : 0.0963	 | 
+Valid Loss     : 0.2392	  | 
+Test Loss     : 0.2378	  | 
+
+
+Epoch : 215
+Train Loss     : 0.0963	 | 
+Valid Loss     : 0.2452	  | 
+Test Loss     : 0.2440	  | 
+
+
+Epoch : 216
+Train Loss     : 0.0901	 | 
+Valid Loss     : 0.2427	  | 
+Test Loss     : 0.2414	  | 
+
+
+Epoch : 217
+Train Loss     : 0.0947	 | 
+Valid Loss     : 0.2417	  | 
+Test Loss     : 0.2401	  | 
+
+
+Epoch : 218
+Train Loss     : 0.0817	 | 
+Valid Loss     : 0.2372	  | 
+Test Loss     : 0.2359	  | 
+
+
+Epoch : 219
+Train Loss     : 0.0900	 | 
+Valid Loss     : 0.2401	  | 
+Test Loss     : 0.2388	  | 
+
+
+Epoch : 220
+Train Loss     : 0.0984	 | 
+Valid Loss     : 0.2413	  | 
+Test Loss     : 0.2401	  | 
+
+
+Epoch : 221
+Train Loss     : 0.0912	 | 
+Valid Loss     : 0.2368	  | 
+Test Loss     : 0.2356	  | 
+
+
+Epoch : 222
+Train Loss     : 0.0921	 | 
+Valid Loss     : 0.2426	  | 
+Test Loss     : 0.2415	  | 
+
+
+Epoch : 223
+Train Loss     : 0.0952	 | 
+Valid Loss     : 0.2449	  | 
+Test Loss     : 0.2439	  | 
+
+
+Epoch : 224
+Train Loss     : 0.0932	 | 
+Valid Loss     : 0.2459	  | 
+Test Loss     : 0.2446	  | 
+
+
+Epoch : 225
+Train Loss     : 0.0926	 | 
+Valid Loss     : 0.2446	  | 
+Test Loss     : 0.2430	  | 
+
+
+Epoch : 226
+Train Loss     : 0.0981	 | 
+Valid Loss     : 0.2389	  | 
+Test Loss     : 0.2374	  | 
+
+
+Epoch : 227
+Train Loss     : 0.0990	 | 
+Valid Loss     : 0.2315	  | 
+Test Loss     : 0.2300	  | 
+
+
+Epoch : 228
+Train Loss     : 0.0869	 | 
+Valid Loss     : 0.2327	  | 
+Test Loss     : 0.2315	  | 
+
+
+Epoch : 229
+Train Loss     : 0.0945	 | 
+Valid Loss     : 0.2275	  | 
+Test Loss     : 0.2262	  | 
+
+
+Epoch : 230
+Train Loss     : 0.0873	 | 
+Valid Loss     : 0.2289	  | 
+Test Loss     : 0.2272	  | 
+
+
+Epoch : 231
+Train Loss     : 0.0924	 | 
+Valid Loss     : 0.2371	  | 
+Test Loss     : 0.2358	  | 
+
+
+Epoch : 232
+Train Loss     : 0.0900	 | 
+Valid Loss     : 0.2385	  | 
+Test Loss     : 0.2372	  | 
+
+
+Epoch : 233
+Train Loss     : 0.0902	 | 
+Valid Loss     : 0.2380	  | 
+Test Loss     : 0.2365	  | 
+
+
+Epoch : 234
+Train Loss     : 0.0886	 | 
+Valid Loss     : 0.2459	  | 
+Test Loss     : 0.2449	  | 
+
+
+Epoch : 235
+Train Loss     : 0.0861	 | 
+Valid Loss     : 0.2442	  | 
+Test Loss     : 0.2433	  | 
+
+
+Epoch : 236
+Train Loss     : 0.0886	 | 
+Valid Loss     : 0.2416	  | 
+Test Loss     : 0.2407	  | 
+
+
+Epoch : 237
+Train Loss     : 0.0947	 | 
+Valid Loss     : 0.2444	  | 
+Test Loss     : 0.2436	  | 
+
+
+Epoch : 238
+Train Loss     : 0.0972	 | 
+Valid Loss     : 0.2390	  | 
+Test Loss     : 0.2378	  | 
+
+
+Epoch : 239
+Train Loss     : 0.0920	 | 
+Valid Loss     : 0.2400	  | 
+Test Loss     : 0.2387	  | 
+
+
+Epoch : 240
+Train Loss     : 0.0919	 | 
+Valid Loss     : 0.2439	  | 
+Test Loss     : 0.2426	  | 
+
+
+Epoch : 241
+Train Loss     : 0.0919	 | 
+Valid Loss     : 0.2437	  | 
+Test Loss     : 0.2423	  | 
+
+
+Epoch : 242
+Train Loss     : 0.0915	 | 
+Valid Loss     : 0.2427	  | 
+Test Loss     : 0.2412	  | 
+
+
+Epoch : 243
+Train Loss     : 0.0947	 | 
+Valid Loss     : 0.2382	  | 
+Test Loss     : 0.2367	  | 
+
+
+Epoch : 244
+Train Loss     : 0.0846	 | 
+Valid Loss     : 0.2437	  | 
+Test Loss     : 0.2421	  | 
+
+
+Epoch : 245
+Train Loss     : 0.0874	 | 
+Valid Loss     : 0.2428	  | 
+Test Loss     : 0.2415	  | 
+
+
+Epoch : 246
+Train Loss     : 0.0980	 | 
+Valid Loss     : 0.2391	  | 
+Test Loss     : 0.2377	  | 
+
+
+Epoch : 247
+Train Loss     : 0.0891	 | 
+Valid Loss     : 0.2446	  | 
+Test Loss     : 0.2432	  | 
+
+
+Epoch : 248
+Train Loss     : 0.0964	 | 
+Valid Loss     : 0.2474	  | 
+Test Loss     : 0.2464	  | 
+
+
+Epoch : 249
+Train Loss     : 0.0876	 | 
+Valid Loss     : 0.2477	  | 
+Test Loss     : 0.2469	  | 
+
+
+Epoch : 250
+Train Loss     : 0.0873	 | 
+Valid Loss     : 0.2441	  | 
+Test Loss     : 0.2429	  | 
+
+
+Epoch : 251
+Train Loss     : 0.0930	 | 
+Valid Loss     : 0.2462	  | 
+Test Loss     : 0.2452	  | 
+
+
+Epoch : 252
+Train Loss     : 0.0843	 | 
+Valid Loss     : 0.2404	  | 
+Test Loss     : 0.2391	  | 
+
+
+Epoch : 253
+Train Loss     : 0.0951	 | 
+Valid Loss     : 0.2459	  | 
+Test Loss     : 0.2450	  | 
+
+
+Epoch : 254
+Train Loss     : 0.0922	 | 
+Valid Loss     : 0.2471	  | 
+Test Loss     : 0.2462	  | 
+
+
+Epoch : 255
+Train Loss     : 0.0893	 | 
+Valid Loss     : 0.2407	  | 
+Test Loss     : 0.2396	  | 
+
+
+Epoch : 256
+Train Loss     : 0.0895	 | 
+Valid Loss     : 0.2348	  | 
+Test Loss     : 0.2333	  | 
+
+
+Epoch : 257
+Train Loss     : 0.0950	 | 
+Valid Loss     : 0.2371	  | 
+Test Loss     : 0.2361	  | 
+
+
+Epoch : 258
+Train Loss     : 0.0912	 | 
+Valid Loss     : 0.2379	  | 
+Test Loss     : 0.2369	  | 
+
+
+Epoch : 259
+Train Loss     : 0.0939	 | 
+Valid Loss     : 0.2408	  | 
+Test Loss     : 0.2402	  | 
+
+
+Epoch : 260
+Train Loss     : 0.0900	 | 
+Valid Loss     : 0.2450	  | 
+Test Loss     : 0.2446	  | 
+
+
+Epoch : 261
+Train Loss     : 0.0913	 | 
+Valid Loss     : 0.2471	  | 
+Test Loss     : 0.2466	  | 
+
+
+Epoch : 262
+Train Loss     : 0.0963	 | 
+Valid Loss     : 0.2496	  | 
+Test Loss     : 0.2491	  | 
+
+
+Epoch : 263
+Train Loss     : 0.0870	 | 
+Valid Loss     : 0.2480	  | 
+Test Loss     : 0.2469	  | 
+
+
+Epoch : 264
+Train Loss     : 0.0960	 | 
+Valid Loss     : 0.2461	  | 
+Test Loss     : 0.2451	  | 
+
+
+Epoch : 265
+Train Loss     : 0.0895	 | 
+Valid Loss     : 0.2444	  | 
+Test Loss     : 0.2430	  | 
+
+
+Epoch : 266
+Train Loss     : 0.0830	 | 
+Valid Loss     : 0.2428	  | 
+Test Loss     : 0.2417	  | 
+
+
+Epoch : 267
+Train Loss     : 0.0940	 | 
+Valid Loss     : 0.2424	  | 
+Test Loss     : 0.2413	  | 
+
+
+Epoch : 268
+Train Loss     : 0.0977	 | 
+Valid Loss     : 0.2478	  | 
+Test Loss     : 0.2468	  | 
+
+
+Epoch : 269
+Train Loss     : 0.0822	 | 
+Valid Loss     : 0.2479	  | 
+Test Loss     : 0.2473	  | 
+
+
+Epoch : 270
+Train Loss     : 0.0948	 | 
+Valid Loss     : 0.2483	  | 
+Test Loss     : 0.2476	  | 
+
+
+Epoch : 271
+Train Loss     : 0.0766	 | 
+Valid Loss     : 0.2479	  | 
+Test Loss     : 0.2470	  | 
+
+
+Epoch : 272
+Train Loss     : 0.0936	 | 
+Valid Loss     : 0.2430	  | 
+Test Loss     : 0.2418	  | 
+
+
+Epoch : 273
+Train Loss     : 0.0903	 | 
+Valid Loss     : 0.2411	  | 
+Test Loss     : 0.2397	  | 
+
+
+Epoch : 274
+Train Loss     : 0.0949	 | 
+Valid Loss     : 0.2412	  | 
+Test Loss     : 0.2400	  | 
+
+
+Epoch : 275
+Train Loss     : 0.0892	 | 
+Valid Loss     : 0.2376	  | 
+Test Loss     : 0.2366	  | 
+
+
+Epoch : 276
+Train Loss     : 0.1067	 | 
+Valid Loss     : 0.2369	  | 
+Test Loss     : 0.2361	  | 
+
+
+Epoch : 277
+Train Loss     : 0.0992	 | 
+Valid Loss     : 0.2431	  | 
+Test Loss     : 0.2426	  | 
+
+
+Epoch : 278
+Train Loss     : 0.0941	 | 
+Valid Loss     : 0.2407	  | 
+Test Loss     : 0.2399	  | 
+
+
+Epoch : 279
+Train Loss     : 0.0965	 | 
+Valid Loss     : 0.2386	  | 
+Test Loss     : 0.2376	  | 
+
+
+Epoch : 280
+Train Loss     : 0.0894	 | 
+Valid Loss     : 0.2410	  | 
+Test Loss     : 0.2402	  | 
+
+
+Epoch : 281
+Train Loss     : 0.0960	 | 
+Valid Loss     : 0.2443	  | 
+Test Loss     : 0.2434	  | 
+
+
+Epoch : 282
+Train Loss     : 0.0850	 | 
+Valid Loss     : 0.2487	  | 
+Test Loss     : 0.2480	  | 
+
+
+Epoch : 283
+Train Loss     : 0.0917	 | 
+Valid Loss     : 0.2423	  | 
+Test Loss     : 0.2412	  | 
+
+
+Epoch : 284
+Train Loss     : 0.0973	 | 
+Valid Loss     : 0.2452	  | 
+Test Loss     : 0.2443	  | 
+
+
+Epoch : 285
+Train Loss     : 0.0984	 | 
+Valid Loss     : 0.2359	  | 
+Test Loss     : 0.2347	  | 
+
+
+Epoch : 286
+Train Loss     : 0.0804	 | 
+Valid Loss     : 0.2431	  | 
+Test Loss     : 0.2421	  | 
+
+
+Epoch : 287
+Train Loss     : 0.0845	 | 
+Valid Loss     : 0.2434	  | 
+Test Loss     : 0.2422	  | 
+
+
+Epoch : 288
+Train Loss     : 0.1062	 | 
+Valid Loss     : 0.2426	  | 
+Test Loss     : 0.2411	  | 
+
+
+Epoch : 289
+Train Loss     : 0.0923	 | 
+Valid Loss     : 0.2470	  | 
+Test Loss     : 0.2461	  | 
+
+
+Epoch : 290
+Train Loss     : 0.0901	 | 
+Valid Loss     : 0.2448	  | 
+Test Loss     : 0.2439	  | 
+
+
+Epoch : 291
+Train Loss     : 0.0952	 | 
+Valid Loss     : 0.2476	  | 
+Test Loss     : 0.2466	  | 
+
+
+Epoch : 292
+Train Loss     : 0.0995	 | 
+Valid Loss     : 0.2463	  | 
+Test Loss     : 0.2449	  | 
+
+
+Epoch : 293
+Train Loss     : 0.1052	 | 
+Valid Loss     : 0.2469	  | 
+Test Loss     : 0.2459	  | 
+
+
+Epoch : 294
+Train Loss     : 0.0922	 | 
+Valid Loss     : 0.2452	  | 
+Test Loss     : 0.2439	  | 
+
+
+Epoch : 295
+Train Loss     : 0.0930	 | 
+Valid Loss     : 0.2500	  | 
+Test Loss     : 0.2492	  | 
+
+
+Epoch : 296
+Train Loss     : 0.0935	 | 
+Valid Loss     : 0.2501	  | 
+Test Loss     : 0.2491	  | 
+
+
+Epoch : 297
+Train Loss     : 0.0951	 | 
+Valid Loss     : 0.2544	  | 
+Test Loss     : 0.2532	  | 
+
+
+Epoch : 298
+Train Loss     : 0.0902	 | 
+Valid Loss     : 0.2544	  | 
+Test Loss     : 0.2534	  | 
+
+
+Epoch : 299
+Train Loss     : 0.1057	 | 
+Valid Loss     : 0.2500	  | 
+Test Loss     : 0.2493	  | 
+
+
+Epoch : 300
+Train Loss     : 0.0941	 | 
+Valid Loss     : 0.2471	  | 
+Test Loss     : 0.2459	  | 
+
+
+################## Training is Done! #########################
+Test affiliation-metrics
+Test precision: 1.0000  | 	Test recall: 0.9955
+
+Test RAP F1
+Test F1: 1.0000  | 	Test precision: 1.0000  | 	Test recall: 1.0000
+
+Test PA F1
+Test F1: 1.0000  | 	Test precision: 1.0000  | 	Test recall: 1.0000
+
+Test PW F1
+Test F1: 1.0000  | 	Test precision: 1.0000  | 	Test recall: 1.0000
+

@@ -1,0 +1,42 @@
+,CutAddPaste0
+Hyper-parameter,"dataset:UCR
+input_channels:1
+kernel_size:8
+stride:1
+final_out_channels:64
+project:2
+dropout:0.45
+features_len:10
+window_size:64
+time_step:16
+num_epoch:300
+beta1:0.9
+beta2:0.99
+lr:0.0003
+weight:0.0005
+drop_last:False
+batch_size:512
+trend_rate:0.01
+rate:1
+cut_rate:12
+detect_nu:0.001
+threshold_determine:one-anomaly
+checkpoint_dir:/workspace/CutAddPaste/results/UCR_seeds_3973hj16/seed_3/checkpoints"
+seed,3
+Train Time,0:25:19.759918
+UCR Accuracy,0.708
+Affiliation Precision,0.82383
+Affiliation Recall,0.81915
+Affiliation F1,0.82148
+RPA Precision,0.64234
+RPA Recall,0.704
+RPA F1,0.67176
+PA Precision,0.97893
+PA Recall,0.706
+PA F1,0.82036
+Point-wise Precision,0.72778
+Point-wise Recall,0.04063
+Point-wise F1,0.07696
+NAB Score (balanced),0.64637
+NAB Score (high precision),0.63087
+NAB Score (high recall),0.66558
