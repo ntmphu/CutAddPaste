@@ -140,30 +140,34 @@ def cut_paste_outliers_same_trend(train_x, configs):
 
 
 # Add outliers to original data via our CutAddPaste method
-def cut_add_paste_outlier(train_x, configs):
+def cut_add_paste_outlier(train_x, configs, *, rng=None, source_rng=None, placements=None):
+    rng = np.random if rng is None else rng
+    source_rng = random if source_rng is None else source_rng
     for i, x_i in enumerate(train_x):
-        # radius = max(int(train_x.shape[1]/6), int(np.random.rand() * train_x.shape[1]))
-        radius = max(int(configs.cut_rate), int(np.random.rand() * train_x.shape[1]))
+        # radius = max(int(train_x.shape[1]/6), int(rng.rand() * train_x.shape[1]))
+        radius = max(int(configs.cut_rate), int(rng.rand() * train_x.shape[1]))
 
-        cut_random = int(random.uniform(0, train_x.shape[0]))
+        cut_random = int(source_rng.uniform(0, train_x.shape[0]))
         cut_data = train_x[cut_random, :, :]
-        from_position = int(np.random.rand() * (train_x.shape[1] - radius))
+        from_position = int(rng.rand() * (train_x.shape[1] - radius))
         cut_data = cut_data[from_position:from_position + radius, :].copy()
         if cut_data.shape[1] > 1:
             elements = np.arange(0, cut_data.shape[1])
             if configs.dim > 1:
-                dim_size = np.random.randint(1, configs.dim)
+                dim_size = rng.randint(1, configs.dim)
             else:
                 dim_size = 1
-            selected_elements = np.random.choice(elements, size=dim_size, replace=False)
+            selected_elements = rng.choice(elements, size=dim_size, replace=False)
             for item in selected_elements:
-                factor = np.random.rand() * configs.trend_rate
-                slope = np.random.choice([-1, 1]) * factor * np.arange(radius)
+                factor = rng.rand() * configs.trend_rate
+                slope = rng.choice([-1, 1]) * factor * np.arange(radius)
                 cut_data[:, item] += slope
         else:
-            factor = np.random.rand() * configs.trend_rate
-            slope = np.random.choice([-1, 1]) * factor * np.arange(radius)
+            factor = rng.rand() * configs.trend_rate
+            slope = rng.choice([-1, 1]) * factor * np.arange(radius)
             cut_data[:, 0] += slope
-        to_position = int(np.random.rand() * (train_x.shape[1] - radius))
+        to_position = int(rng.rand() * (train_x.shape[1] - radius))
+        if placements is not None:
+            placements[i] = (cut_random, from_position, to_position, radius)
         train_x[i, to_position:to_position + radius, :] = cut_data[:, :]
     return train_x

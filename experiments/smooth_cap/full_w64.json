@@ -1,0 +1,17 @@
+{
+  "epochs": 80,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation_seed": 2026,
+  "validation_fraction": 0.2,
+  "min_patch": 40,
+  "window_size": 64,
+  "time_step": 64,
+  "features_len": 10,
+  "blend_percent": 20
+}
