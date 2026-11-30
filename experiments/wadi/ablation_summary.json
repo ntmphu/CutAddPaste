@@ -1,0 +1,102 @@
+{
+  "dataset": "WADI.A2_19Nov2019",
+  "seeds": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  "total_runs": 70,
+  "units": "F1 percent (mean ± std over 10 runs, ddof=1 for ours)",
+  "paper_source": "https://yangrenyu.github.io/paper/kdd2024-cap.pdf (Table 3 & Table 5)",
+  "results": [
+    {
+      "method": "CutAddPaste",
+      "paper": {
+        "rpa_f1": { "mean": 26.58, "std": 3.47 },
+        "pa_f1": { "mean": 65.20, "std": 10.15 },
+        "pw_f1": { "mean": 20.90, "std": 8.43 },
+        "aff_f1": { "mean": 71.45, "std": 1.80 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 26.69, "std": 7.71 },
+        "pa_f1": { "mean": 59.60, "std": 12.29 },
+        "pw_f1": { "mean": 20.72, "std": 9.50 },
+        "aff_f1": { "mean": 71.22, "std": 1.51 }
+      }
+    },
+    {
+      "method": "Diff-CutPaste",
+      "paper": {
+        "rpa_f1": { "mean": 23.36, "std": 5.83 },
+        "pa_f1": { "mean": 59.57, "std": 5.43 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 22.99, "std": 3.80 },
+        "pa_f1": { "mean": 60.19, "std": 12.27 },
+        "pw_f1": { "mean": 15.43, "std": 6.09 },
+        "aff_f1": { "mean": 70.80, "std": 0.36 }
+      }
+    },
+    {
+      "method": "SameCAP",
+      "paper": {
+        "rpa_f1": { "mean": 19.83, "std": 7.61 },
+        "pa_f1": { "mean": 50.46, "std": 16.40 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 23.69, "std": 10.20 },
+        "pa_f1": { "mean": 58.68, "std": 15.93 },
+        "pw_f1": { "mean": 21.31, "std": 8.33 },
+        "aff_f1": { "mean": 71.33, "std": 2.30 }
+      }
+    },
+    {
+      "method": "TrendAdd",
+      "paper": {
+        "rpa_f1": { "mean": 14.65, "std": 5.81 },
+        "pa_f1": { "mean": 76.31, "std": 5.15 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 19.01, "std": 9.78 },
+        "pa_f1": { "mean": 76.10, "std": 8.99 },
+        "pw_f1": { "mean": 32.05, "std": 8.48 },
+        "aff_f1": { "mean": 75.41, "std": 4.41 }
+      }
+    },
+    {
+      "method": "Cutout",
+      "paper": {
+        "rpa_f1": { "mean": 11.87, "std": 8.70 },
+        "pa_f1": { "mean": 35.59, "std": 11.05 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 5.53, "std": 5.71 },
+        "pa_f1": { "mean": 23.63, "std": 14.19 },
+        "pw_f1": { "mean": 14.48, "std": 8.42 },
+        "aff_f1": { "mean": 71.05, "std": 0.88 }
+      }
+    },
+    {
+      "method": "Same-CutPaste",
+      "paper": {
+        "rpa_f1": { "mean": 9.60, "std": 8.10 },
+        "pa_f1": { "mean": 34.29, "std": 14.39 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 6.08, "std": 6.66 },
+        "pa_f1": { "mean": 34.89, "std": 18.92 },
+        "pw_f1": { "mean": 16.31, "std": 3.56 },
+        "aff_f1": { "mean": 70.96, "std": 0.74 }
+      }
+    },
+    {
+      "method": "PointAdd",
+      "paper": {
+        "rpa_f1": { "mean": 7.18, "std": 4.11 },
+        "pa_f1": { "mean": 34.04, "std": 16.24 }
+      },
+      "ours": {
+        "rpa_f1": { "mean": 8.42, "std": 4.80 },
+        "pa_f1": { "mean": 34.38, "std": 14.45 },
+        "pw_f1": { "mean": 16.01, "std": 3.68 },
+        "aff_f1": { "mean": 70.64, "std": 0.06 }
+      }
+    }
+  ]
+}
